@@ -44,12 +44,10 @@ ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선�
 
 ---
 ## 🎯궁금했던 부분
-## Arduino 작동 원리
-Arduino는 하드웨어(보드) + 소프트웨어(Arduino IDE)로 구성된 오픈 소스 마이크로컨트롤러 플랫폼 입니다.  
+## 1. Arduino 작동 원리
+* Arduino는 하드웨어(보드) + 소프트웨어(Arduino IDE)로 구성된 오픈 소스 마이크로컨트롤러 플랫폼 입니다.  
 쉽게 프로그래밍하여 전자회로, 로봇, IoT(사물인터넷) 등 다양한 프로젝트를 만들 수 있습니다.  
 
-
-ㅔㅔㅔ
 Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프로젝트</strong>에 많이 사용되지만, <strong>근본적인 작동 방식과 목적이 완전히 다릅니다</strong>.</p>
 <h2>✅ <strong>Arduino vs Raspberry Pi 비교</strong></h2>
 
