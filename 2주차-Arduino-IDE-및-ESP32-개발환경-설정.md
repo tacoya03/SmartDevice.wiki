@@ -1,3 +1,5 @@
+### **✅ 강의 내용 정리**  
+
 IDE(Integrated Development Environment, 통합 개발 환경)란?
 IDE(통합 개발 환경)는 프로그래밍을 보다 쉽게 할 수 있도록 여러 도구를 하나의 소프트웨어 패키지로 제공하는 개발 도구입니다. 보통 IDE는 다음과 같은 구성 요소를 포함합니다.
 
@@ -46,3 +48,19 @@ Arduino Cloud와의 통합 기능 강화
 
 시리얼 데이터를 보다 쉽게 분석할 수 있도록 시리얼 모니터 UI 개선
 Arduino IDE 2.3.4 버전은 초보자뿐만 아니라 전문 개발자에게도 적합하도록 기능이 강화되었으며, 보다 빠르고 편리한 개발 환경을 제공합니다.
+
+<h2><strong>① ESP32란?</strong></h2>
+<p>ESP32는 <strong>Espressif Systems</strong>에서 개발한 MCU로, <strong>고성능과 저전력</strong>을 모두 지원합니다. <strong>Wi-Fi, Bluetooth, BLE(Bluetooth Low Energy) 기능</strong>이 내장되어 있어 IoT(사물인터넷) 프로젝트에 적합합니다.</p>
+
+
+## **② ESP32 보드 종류**  
+ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선택할 수 있습니다.  
+
+| 보드 이름 | 특징 |
+|----------|------|
+| **ESP32 DevKit V1** | 가장 많이 사용되는 일반적인 보드 |
+| **ESP32-S3 DevKit** | 더 높은 성능과 USB 지원 |
+| **ESP32-C3 DevKit** | RISC-V 기반 저전력 보드 |
+| **ESP32-WROOM-32** | 기본 ESP32 모듈 |
+| **ESP32-WROVER** | 추가 PSRAM(8MB) 포함 |
+| **ESP32-CAM** | 카메라 모듈 내장, 영상 스트리밍 가능 |
