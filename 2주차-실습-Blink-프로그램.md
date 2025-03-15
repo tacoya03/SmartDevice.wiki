@@ -1,9 +1,9 @@
 ## 🎯Blink를 이용하여 ESP32 보드의 내장 LED를 점멸하게 하는 실습
 
 ## 1. 실습환경
-✅개발 보드: ESP32
-✅개발 도구: Arduino IDE
-✅사용 언어: C++
+✅개발 보드: ESP32<br>
+✅개발 도구: Arduino IDE<br>
+✅사용 언어: C++<br>
 ✅필요물품: USB to Micro 5pin, USB to C
 
 ## 2. 실습 과정
