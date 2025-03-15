@@ -15,10 +15,12 @@
 
 ---
 <img width="861" alt="2" src="https://github.com/user-attachments/assets/b673449a-ec28-4c5e-9d20-0f913ff43adb" />
+
 * 보드 매니저 클릭 후, 표시한 "ESP32 by Espressif Systems" 설치
 
 ---
 <img width="848" alt="3" src="https://github.com/user-attachments/assets/88f46759-827a-4e2a-a91b-0b3a0ed321a5" />
+
 * 표시한 곳에서 위 그림과 같이 셋팅
 
 ---
@@ -26,31 +28,38 @@
 
 ---
 <img width="586" alt="4" src="https://github.com/user-attachments/assets/ecb16459-d39c-4c0a-8b36-cc3a6388e4bd" />
+
 * 장치 관리자 - 포트를 통해 정상적으로 있는지 확인
 
 ---
 <img width="848" alt="5" src="https://github.com/user-attachments/assets/5ef39057-3911-42e9-8375-35e230f60eb9" />
+
 * 보드 및 포트 확인
 
 ---
 <img width="848" alt="6" src="https://github.com/user-attachments/assets/fff220ae-be50-44bb-80ea-25ffb7c7fdda" />
+
 * 파일 - 예제 - 01.Basics - Blink 클릭
 
 ---
 <img width="847" alt="7" src="https://github.com/user-attachments/assets/09ad5463-3701-4440-8fd8-8defabec550d" />
+
 * 보드/포트 확인하고 표시한 "->" 화살표를 누른다
 
 ---
 ## 3. 실습결과
 ![KakaoTalk_20250315_172929794](https://github.com/user-attachments/assets/79fd06d1-92f5-43af-92dd-4ca02c1251f8)
-위와 같이 나오는지 확인
+
+* 위와 같이 나오는지 확인
 
 ---
 ## 🎯LED 점멸속도 조절 (추가실습)
 <img width="847" alt="8" src="https://github.com/user-attachments/assets/05b4a122-dfe1-48ca-b289-7cb4b182f14c" />
+
 * delay(500)으로 변경했을 때 점멸 속도가 빨라졌다<br>
 * delay(2000)으로 변경했을 때 점멸 속도가 느려졌다
 
 ---
 ![KakaoTalk_20250315_184917805](https://github.com/user-attachments/assets/3ebb5e9f-58a7-47f7-9b68-e3ea2f042735)
-위 영상은 delay(500) 설정하였을 때 결과입니다
+
+* 위 영상은 delay(500) 설정하였을 때 결과입니다
