@@ -51,7 +51,7 @@ ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선�
 ---
 ## 2. Arduino 와 Raspberry Pi 차이
 Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프로젝트</strong>에 많이 사용되지만, <strong>근본적인 작동 방식과 목적이 완전히 다릅니다</strong>.</p>
-<h2>✅ <strong>Arduino vs Raspberry Pi 비교</strong></h2>
+<h2><strong>Arduino vs Raspberry Pi 비교</strong></h2>
 
   | Arduino | Raspberry Pi
 -- | -- | --
