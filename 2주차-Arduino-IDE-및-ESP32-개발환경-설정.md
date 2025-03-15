@@ -71,7 +71,7 @@ Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프�
 * Raspberry Pi → 메인 서버 역할 (웹 대시보드, 데이터 처리)
 * Arduino → 센서 데이터 수집 및 실시간 제어
 
-✅Raspberry Pi가 Arduino와 통신하면서 하드웨어를 직접 제어하는 방식도 가능!<br>
+✅Raspberry Pi가 Arduino와 통신하면서 하드웨어를 직접 제어하는 방식도 가능합니다<br>
 ✅I2C, UART 시리얼 통신을 통해 Raspberry Pi ↔ Arduino 연결
 
 ---
