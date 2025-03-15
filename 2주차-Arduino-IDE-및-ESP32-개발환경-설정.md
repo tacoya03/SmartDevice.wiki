@@ -27,7 +27,7 @@ IDE를 사용하면 프로그래밍 작업을 보다 효율적으로 수행할 �
 
 ---
 ## 3. ESP32란?
-<p>ESP32는 <strong>Espressif Systems</strong>에서 개발한 MCU로, <strong>고성능과 저전력</strong>을 모두 지원합니다. <strong>Wi-Fi, Bluetooth, BLE(Bluetooth Low Energy) 기능</strong>이 내장되어 있어 IoT(사물인터넷) 프로젝트에 적합합니다.</p>
+<p>ESP32는 Espressif Systems에서 개발한 MCU로, 고성능과 저전력을 모두 지원합니다. Wi-Fi, Bluetooth, BLE(Bluetooth Low Energy) 기능이 내장되어 있어 IoT(사물인터넷) 프로젝트에 적합합니다.</p>
 
 ---
 ## 4. ESP32 보드 종류
@@ -45,7 +45,39 @@ ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선�
 ---
 ## ✅ 궁금했던 부분
 ## Arduino 작동 원리
-Arduino는 하드웨어(보드) + 소프트웨어(Arduino IDE)로 구성된 **오픈 소스 마이크로컨트롤러 플랫폼**입니다.  
-쉽게 프로그래밍하여 **전자회로, 로봇, IoT(사물인터넷) 등 다양한 프로젝트**를 만들 수 있습니다.  
+Arduino는 하드웨어(보드) + 소프트웨어(Arduino IDE)로 구성된 오픈 소스 마이크로컨트롤러 플랫폼 입니다.  
+쉽게 프로그래밍하여 전자회로, 로봇, IoT(사물인터넷) 등 다양한 프로젝트를 만들 수 있습니다.  
 
-이 가이드에서는 **Arduino의 내부 작동 원리, 하드웨어 구조, 소프트웨어 실행 과정, 그리고 펌웨어 업로드 과정**을 자세히 설명합니다.  
+
+ㅔㅔㅔ
+Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프로젝트</strong>에 많이 사용되지만, <strong>근본적인 작동 방식과 목적이 완전히 다릅니다</strong>.</p>
+<h2>✅ <strong>Arduino vs Raspberry Pi 비교</strong></h2>
+
+  | Arduino | Raspberry Pi
+-- | -- | --
+정의 | 마이크로컨트롤러(MCU) 기반 개발 보드 | 리눅스 기반 초소형 컴퓨터 (SBC)
+운영체제(OS) | 없음 (펌웨어 직접 실행) | Linux (Raspberry Pi OS 등)
+프로그래밍 언어 | C++, Python, MicroPython | Python, C++, Java, Scratch 등
+처리 능력 | 단순한 작업(센서 입력, 모터 제어) | 멀티태스킹, 영상·오디오 처리 가능
+전원 관리 | 초저전력 (배터리 구동 가능) | 고전력 (5V 2A 이상 필요)
+입출력 (I/O) | 아날로그 & 디지털 핀 직접 제어 가능 | GPIO 핀 있음, 하지만 아날로그 입력 없음
+네트워크 지원 | 기본적으로 없음 (Wi-Fi, Bluetooth 모듈 필요) | 기본적으로 Wi-Fi, Bluetooth, Ethernet 가능 (모델에 따라 다름)
+멀티태스킹 | 불가능 (한 번에 한 작업만 실행) | 가능 (여러 프로그램 동시 실행)
+사용 용도 | 센서 데이터 수집, 로봇, IoT | 웹 서버, 미디어 센터, AI, 게임, IoT
+
+<h2>✅ <strong>Arduino + Raspberry Pi를 함께 사용할 수도 있어!</strong></h2>
+<p>🎯 <strong>예제: 스마트 홈 시스템</strong></p>
+<ul>
+<li><strong>Raspberry Pi</strong> → 메인 서버 역할 (웹 대시보드, 데이터 처리)</li>
+<li><strong>Arduino</strong> → 센서 데이터 수집 및 실시간 제어</li>
+</ul>
+<p>📌 <strong>Raspberry Pi가 Arduino와 통신하면서 하드웨어를 직접 제어하는 방식도 가능!</strong><br>
+📌 <strong>예: I2C, UART 시리얼 통신을 통해 Raspberry Pi ↔ Arduino 연결</strong></p>
+<hr>
+<h2>✅ <strong>결론</strong></h2>
+<p>✅ <strong>Arduino = 하드웨어 제어 최적화 (센서, 모터, 실시간 제어)</strong><br>
+✅ <strong>Raspberry Pi = 초소형 컴퓨터 (멀티태스킹, 네트워크, AI 가능)</strong><br>
+✅ <strong>둘을 함께 사용하면 더욱 강력한 프로젝트 가능!</strong></p>
+<p>🎯 <strong>한마디로, Arduino는 “손발”, Raspberry Pi는 “뇌” 역할을 한다고 보면 돼!</strong> 😊🔥</p></body></html><!--EndFragment-->
+</body>
+</html>
