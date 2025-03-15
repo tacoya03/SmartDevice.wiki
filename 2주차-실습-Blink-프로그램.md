@@ -7,7 +7,7 @@
 ✅필요물품: USB to Micro 5pin, USB to C
 
 ## 2. 실습 과정
-* 개인 노트북에 USB to Micro 5pin 케이블을 이용하여 ESP32와 연결<br>
+* 개인 노트북에 USB to Micro 5pin 케이블을 이용하여 ESP32와 연결합니다<br>
 (USB to C 젠더를 이용하여 진행하였습니다)
 ---
 <img width="848" alt="1" src="https://github.com/user-attachments/assets/c6e73ce4-dc7e-44cc-a4a4-fd0c98d1ad50" />
