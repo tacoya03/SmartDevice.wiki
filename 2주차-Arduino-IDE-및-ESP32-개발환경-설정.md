@@ -19,10 +19,11 @@ IDE를 사용하면 프로그래밍 작업을 보다 효율적으로 수행할 �
 다양한 보드 지원: Arduino Uno, Mega, Nano 등 여러 아두이노 보드를 지원.
 초기에는 단순한 인터페이스를 제공하는 Arduino IDE 1.x 버전이 주로 사용되었지만, 최신 버전(Arduino IDE 2.x)에서는 더욱 강력한 기능이 추가되었습니다.
 
+---
 ## 3. ESP32란?
 <p>ESP32는 <strong>Espressif Systems</strong>에서 개발한 MCU로, <strong>고성능과 저전력</strong>을 모두 지원합니다. <strong>Wi-Fi, Bluetooth, BLE(Bluetooth Low Energy) 기능</strong>이 내장되어 있어 IoT(사물인터넷) 프로젝트에 적합합니다.</p>
 
-
+---
 ## 4. ESP32 보드 종류
 ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선택할 수 있습니다.  
 
@@ -35,7 +36,7 @@ ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선�
 | **ESP32-WROVER** | 추가 PSRAM(8MB) 포함 |
 | **ESP32-CAM** | 카메라 모듈 내장, 영상 스트리밍 가능 |
 
-
+---
 # ✅ 공부하며 궁금했던 부  
 ## **Arduino 작동 원리 - 완벽 가이드**  
 Arduino는 **하드웨어(보드) + 소프트웨어(Arduino IDE)**로 구성된 **오픈 소스 마이크로컨트롤러 플랫폼**입니다.  
