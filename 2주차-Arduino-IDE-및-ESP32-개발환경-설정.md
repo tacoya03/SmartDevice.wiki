@@ -66,7 +66,7 @@ Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프�
 사용 용도 | 센서 데이터 수집, 로봇, IoT | 웹 서버, 미디어 센터, AI, 게임, IoT
 
 ---
-## 3. Arduino + Raspberry Pi를 함께 사용할 수 있다
+## 3. Arduino + Raspberry Pi를 함께 사용
 ✅스마트 홈 시스템
 * Raspberry Pi → 메인 서버 역할 (웹 대시보드, 데이터 처리)
 * Arduino → 센서 데이터 수집 및 실시간 제어
