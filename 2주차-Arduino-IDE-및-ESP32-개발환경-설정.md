@@ -10,10 +10,10 @@ IDE(통합 개발 환경)는 프로그래밍을 보다 쉽게 할 수 있도록 
 버전 관리 도구: Git 등과 연동하여 코드 변경 사항을 추적
 IDE를 사용하면 프로그래밍 작업을 보다 효율적으로 수행할 수 있으며, 대표적인 IDE에는 Visual Studio, Eclipse, IntelliJ IDEA, PyCharm 등이 있습니다.
 
-Arduino IDE란?
+## 2. Arduino IDE란?
 Arduino IDE는 아두이노(Arduino) 보드를 프로그래밍하기 위한 통합 개발 환경입니다. 아두이노 보드를 사용하면 센서 및 모터와 같은 하드웨어를 쉽게 제어할 수 있으며, 이를 위한 프로그래밍을 지원하는 도구가 Arduino IDE입니다.
 
-Arduino IDE의 주요 특징
+## 3. Arduino IDE의 주요 특징
 간단한 코드 편집기: 아두이노의 기본 프로그래밍 언어(C++ 기반)를 쉽게 작성할 수 있도록 설계됨.
 컴파일 및 업로드 기능: 코드를 작성한 후 아두이노 보드에 업로드하여 실행할 수 있음.
 시리얼 모니터 제공: 보드와의 시리얼 통신을 확인할 수 있음.
@@ -21,7 +21,7 @@ Arduino IDE의 주요 특징
 다양한 보드 지원: Arduino Uno, Mega, Nano 등 여러 아두이노 보드를 지원.
 초기에는 단순한 인터페이스를 제공하는 Arduino IDE 1.x 버전이 주로 사용되었지만, 최신 버전(Arduino IDE 2.x)에서는 더욱 강력한 기능이 추가되었습니다.
 
-Arduino IDE 2.3.4의 특징
+## 4. Arduino IDE 2.3.4의 특징
 Arduino IDE 2.x는 기존 1.x 버전보다 많은 개선이 이루어진 최신 버전이며, 2.3.4 버전은 다음과 같은 주요 기능을 제공합니다.
 
 빠른 코드 편집 기능
@@ -49,11 +49,11 @@ Arduino Cloud와의 통합 기능 강화
 시리얼 데이터를 보다 쉽게 분석할 수 있도록 시리얼 모니터 UI 개선
 Arduino IDE 2.3.4 버전은 초보자뿐만 아니라 전문 개발자에게도 적합하도록 기능이 강화되었으며, 보다 빠르고 편리한 개발 환경을 제공합니다.
 
-<h2><strong>① ESP32란?</strong></h2>
+## 5. ESP32란?
 <p>ESP32는 <strong>Espressif Systems</strong>에서 개발한 MCU로, <strong>고성능과 저전력</strong>을 모두 지원합니다. <strong>Wi-Fi, Bluetooth, BLE(Bluetooth Low Energy) 기능</strong>이 내장되어 있어 IoT(사물인터넷) 프로젝트에 적합합니다.</p>
 
 
-## **② ESP32 보드 종류**  
+## 6. ESP32 보드 종류
 ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선택할 수 있습니다.  
 
 | 보드 이름 | 특징 |
