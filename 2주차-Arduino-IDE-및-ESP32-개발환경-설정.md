@@ -48,6 +48,8 @@ ESP32는 여러 가지 보드로 출시되었으며, 프로젝트에 맞게 선�
 * Arduino는 하드웨어(보드) + 소프트웨어(Arduino IDE)로 구성된 오픈 소스 마이크로컨트롤러 플랫폼 입니다.  
 쉽게 프로그래밍하여 전자회로, 로봇, IoT(사물인터넷) 등 다양한 프로젝트를 만들 수 있습니다.  
 
+---
+## 2. Arduino 와 Raspberry Pi 차이
 Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프로젝트</strong>에 많이 사용되지만, <strong>근본적인 작동 방식과 목적이 완전히 다릅니다</strong>.</p>
 <h2>✅ <strong>Arduino vs Raspberry Pi 비교</strong></h2>
 
@@ -63,19 +65,16 @@ Arduino와 Raspberry Pi는 모두 <strong>임베디드 시스템과 전자 프�
 멀티태스킹 | 불가능 (한 번에 한 작업만 실행) | 가능 (여러 프로그램 동시 실행)
 사용 용도 | 센서 데이터 수집, 로봇, IoT | 웹 서버, 미디어 센터, AI, 게임, IoT
 
-<h2>✅ <strong>Arduino + Raspberry Pi를 함께 사용할 수도 있어!</strong></h2>
-<p>🎯 <strong>예제: 스마트 홈 시스템</strong></p>
-<ul>
-<li><strong>Raspberry Pi</strong> → 메인 서버 역할 (웹 대시보드, 데이터 처리)</li>
-<li><strong>Arduino</strong> → 센서 데이터 수집 및 실시간 제어</li>
-</ul>
-<p>📌 <strong>Raspberry Pi가 Arduino와 통신하면서 하드웨어를 직접 제어하는 방식도 가능!</strong><br>
-📌 <strong>예: I2C, UART 시리얼 통신을 통해 Raspberry Pi ↔ Arduino 연결</strong></p>
-<hr>
-<h2>✅ <strong>결론</strong></h2>
-<p>✅ <strong>Arduino = 하드웨어 제어 최적화 (센서, 모터, 실시간 제어)</strong><br>
-✅ <strong>Raspberry Pi = 초소형 컴퓨터 (멀티태스킹, 네트워크, AI 가능)</strong><br>
-✅ <strong>둘을 함께 사용하면 더욱 강력한 프로젝트 가능!</strong></p>
-<p>🎯 <strong>한마디로, Arduino는 “손발”, Raspberry Pi는 “뇌” 역할을 한다고 보면 돼!</strong> 😊🔥</p></body></html><!--EndFragment-->
-</body>
-</html>
+---
+## 3. Arduino + Raspberry Pi를 함께 사용할 수 있다
+✅스마트 홈 시스템
+* Raspberry Pi → 메인 서버 역할 (웹 대시보드, 데이터 처리)
+* Arduino → 센서 데이터 수집 및 실시간 제어
+
+✅Raspberry Pi가 Arduino와 통신하면서 하드웨어를 직접 제어하는 방식도 가능!
+✅I2C, UART 시리얼 통신을 통해 Raspberry Pi ↔ Arduino 연결
+
+---
+✅정리하자면
+* Arduino = 하드웨어 제어 최적화 (센서, 모터, 실시간 제어)
+* Raspberry Pi = 초소형 컴퓨터 (멀티태스킹, 네트워크, AI 가능)
