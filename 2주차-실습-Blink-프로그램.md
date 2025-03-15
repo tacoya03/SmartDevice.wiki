@@ -8,6 +8,7 @@
 
 ## 2. 실습 과정
 <img width="848" alt="1" src="https://github.com/user-attachments/assets/c6e73ce4-dc7e-44cc-a4a4-fd0c98d1ad50" />
+
 * 파일 -> 기본설정 클릭
 편한 사용을 위해 언어를 한국어로 설정<br>
 추가 보드 관리자 URL에 "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json" 입력
