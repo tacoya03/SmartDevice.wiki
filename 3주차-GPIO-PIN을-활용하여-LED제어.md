@@ -67,6 +67,7 @@ LED가 자동으로 점멸한다<br>
    - GND(접지): **GND**
 
 ✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
+
 <img width="395" alt="1" src="https://github.com/user-attachments/assets/4ae032f0-0f51-4f00-8f09-aebf7c544e4d" />
 
 ✅**실습 코드**
@@ -104,6 +105,7 @@ https://github.com/user-attachments/assets/338700b0-46a6-4968-88bf-5a8c3d8667bb
    - GND: **GND**
 
 ✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
+
 <img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" />
 
 ✅**실습 코드**
@@ -141,6 +143,7 @@ https://github.com/user-attachments/assets/121058bc-7e3a-4de1-a803-7136e8e92172
    - GND: **GND**
 
 ✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
+
 <img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" />
 
 ✅**실습 코드**
