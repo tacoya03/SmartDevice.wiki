@@ -64,12 +64,12 @@ LED가 자동으로 점멸한다<br>
 - LED 모듈
    - S(신호): **D4**
    - VCC(전원): **3.3V**
-   - GND(접지): **GND**
+   - GND(접지): **GND**<br>
 
 ✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
 
 <img width="395" alt="1" src="https://github.com/user-attachments/assets/4ae032f0-0f51-4f00-8f09-aebf7c544e4d" />
-
+<br>
 ✅**실습 코드**
 ```
 const int ledPin = 4; // D4 핀에 LED 연결
