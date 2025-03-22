@@ -58,7 +58,7 @@ ESP32의 GPIO 핀들은 다양한 역할을 수행하며, 대표적인 용도는
 ---
 # 🎯GPIO를 통한 입출력 실습
 ## **1. 디지털 출력을 이용하여 LED를 켜고 끄기**
-LED가 자동으로 점멸한다
+LED가 자동으로 점멸한다<br>
 
 ✅**회로 연결**
 - LED 모듈
@@ -86,7 +86,8 @@ void loop() {
 ```
 ---
 ## **2. 버튼 제어를 통해 LED 끄기**
-기본적으로 LED에 불이 켜져있는 상태이며, 버튼을 누를시에 LED에 불이 꺼지는 것을 확인할 수 있다.
+기본적으로 LED에 불이 켜져있는 상태이며, 버튼을 누를시에 LED에 불이 꺼지는 것을 확인할 수 있다.<br>
+
 ✅**회로 연결**
 - LED 모듈
    - S: **D4**
@@ -118,7 +119,9 @@ void loop() {
 ```
 
 ---
-## **3. 디지털 출력을 이용하여 LED를 켜고 끄기**
+## **3. 버튼 제어를 통해 LED 켜기**
+기본적으로 LED에 불이 꺼져있는 상태이며, 버튼을 누를시에 LED에 불이 켜지는 것을 확인할 수 있다.<br>
+
 ✅**회로 연결**
 - LED 모듈
    - S: **D4**
@@ -145,6 +148,6 @@ void setup() {
 
 void loop() {
   buttonState = digitalRead(buttonPin);
-  digitalWrite(ledPin, buttonState);
+  digitalWrite(ledPin, !buttonState);
 }
 ```
