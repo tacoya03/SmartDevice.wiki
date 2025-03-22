@@ -64,7 +64,22 @@ ESP32의 GPIO 핀들은 다양한 역할을 수행하며, 대표적인 용도는
    - VCC(전원): 3.3V
    - GND(접지): GND
 
-* 보드와 LED 모듈을 아래 그림과 동일하게 연결한다
+✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
 <img width="395" alt="1" src="https://github.com/user-attachments/assets/4ae032f0-0f51-4f00-8f09-aebf7c544e4d" />
 
+✅**실습 코드**
+'''
+const int ledPin = 4; // D4 핀에 LED 연결
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH); // LED ON
+  delay(1000);
+  digitalWrite(ledPin, LOW);  // LED OFF
+  delay(1000);
+}
+'''
 ---
