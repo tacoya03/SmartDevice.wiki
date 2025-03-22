@@ -83,3 +83,37 @@ void loop() {
 }
 ```
 ---
+## **2. 디지털 출력을 이용하여 LED를 켜고 끄기**
+✅**회로 연결**
+- LED 모듈
+   - S: D4
+   - VCC: 3.3V
+   - GND: GND
+- 버튼 모듈
+   - S: D33
+   - VCC: 3.3V
+   - GND: GND
+
+✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
+<img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" />
+
+✅**실습 코드**
+```
+const int ledPin = 4;
+const int buttonPin = 33;
+int buttonState = 0;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(buttonPin, INPUT);
+}
+
+void loop() {
+  buttonState = digitalRead(buttonPin);
+  digitalWrite(ledPin, buttonState);
+}
+```
+
+---
+
+ss
