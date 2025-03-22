@@ -103,11 +103,11 @@ https://github.com/user-attachments/assets/338700b0-46a6-4968-88bf-5a8c3d8667bb
 - 버튼 모듈
    - S: **D33**
    - VCC: **3.3V**
-   - GND: **GND**
+   - GND: **GND**<br>
 
 ✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
 
-<img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" />
+<img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" /><br>
 
 ✅**실습 코드**
 ```
@@ -125,6 +125,8 @@ void loop() {
   digitalWrite(ledPin, buttonState);
 }
 ```
+
+<br>
 ✅**실습 영상**
 
 https://github.com/user-attachments/assets/121058bc-7e3a-4de1-a803-7136e8e92172
@@ -141,11 +143,11 @@ https://github.com/user-attachments/assets/121058bc-7e3a-4de1-a803-7136e8e92172
 - 버튼 모듈
    - S: **D33**
    - VCC: **3.3V**
-   - GND: **GND**
+   - GND: **GND**<br>
 
 ✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
 
-<img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" />
+<img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" /><br>
 
 ✅**실습 코드**
 ```
@@ -164,6 +166,7 @@ void loop() {
 }
 ```
 
+<br>
 ✅**실습 영상**
 
 https://github.com/user-attachments/assets/fe7d1ec8-02f9-4af6-a790-ba64fbf0f864
