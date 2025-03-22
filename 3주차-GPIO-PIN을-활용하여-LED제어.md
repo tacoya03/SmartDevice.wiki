@@ -84,6 +84,10 @@ void loop() {
   delay(1000);
 }
 ```
+
+✅**실습 영상**
+https://github.com/user-attachments/assets/338700b0-46a6-4968-88bf-5a8c3d8667bb
+
 ---
 ## **2. 버튼 제어를 통해 LED 끄기**
 기본적으로 LED에 불이 켜져있는 상태이며, 버튼을 누를시에 LED에 불이 꺼지는 것을 확인할 수 있다.<br>
@@ -117,6 +121,8 @@ void loop() {
   digitalWrite(ledPin, buttonState);
 }
 ```
+✅**실습 영상**
+https://github.com/user-attachments/assets/121058bc-7e3a-4de1-a803-7136e8e92172
 
 ---
 ## **3. 버튼 제어를 통해 LED 켜기**
@@ -151,3 +157,6 @@ void loop() {
   digitalWrite(ledPin, !buttonState);
 }
 ```
+
+✅**실습 영상**
+https://github.com/user-attachments/assets/fe7d1ec8-02f9-4af6-a790-ba64fbf0f864
