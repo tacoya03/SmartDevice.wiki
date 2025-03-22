@@ -58,11 +58,11 @@ ESP32의 GPIO 핀들은 다양한 역할을 수행하며, 대표적인 용도는
 ---
 # 🎯GPIO를 통한 입출력 실습
 ## **1. 디지털 출력을 이용하여 LED를 켜고 끄기**
-✅**회로 연결**<br>
-**LED 모듈**<br>
-&emsp;- S(신호): D4
-- VCC(전원): 3.3V
-- GND(접지): GND
+###**✅회로 연결**
+- **LED 모듈**<br>
+&emsp;* S(신호): D4
+* VCC(전원): 3.3V
+* GND(접지): GND
 
 * 보드와 LED 모듈을 아래 그림과 동일하게 연결한다
 <img width="395" alt="1" src="https://github.com/user-attachments/assets/4ae032f0-0f51-4f00-8f09-aebf7c544e4d" />
