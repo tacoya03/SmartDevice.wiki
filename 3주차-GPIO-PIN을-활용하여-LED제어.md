@@ -84,7 +84,9 @@ void loop() {
   digitalWrite(ledPin, LOW);  // LED OFF
   delay(1000);
 }
-```<br>
+```
+
+<br>
 
 ✅**실습 영상**
 
