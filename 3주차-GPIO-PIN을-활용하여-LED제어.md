@@ -87,7 +87,6 @@ void loop() {
 ```
 
 <br>
-
 ✅**실습 영상**
 
 https://github.com/user-attachments/assets/338700b0-46a6-4968-88bf-5a8c3d8667bb
