@@ -68,7 +68,7 @@ ESP32의 GPIO 핀들은 다양한 역할을 수행하며, 대표적인 용도는
 <img width="395" alt="1" src="https://github.com/user-attachments/assets/4ae032f0-0f51-4f00-8f09-aebf7c544e4d" />
 
 ✅**실습 코드**
-'''
+```
 const int ledPin = 4; // D4 핀에 LED 연결
 
 void setup() {
@@ -81,5 +81,5 @@ void loop() {
   digitalWrite(ledPin, LOW);  // LED OFF
   delay(1000);
 }
-'''
+```
 ---
