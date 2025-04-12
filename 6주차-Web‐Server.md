@@ -177,15 +177,16 @@ void loop() {
 ## **2. 내장 LED 제어하는 웹 서버**
 
 ### ✅**실습과정**
-1. r
+1. 실습을 위해 라이브러리 매니저에서 "ESPAsyncWebServer" 를 설치한다
 
 <img width="165" alt="a" src="https://github.com/user-attachments/assets/702b74a6-f3bb-4824-abb1-c6863a02cc86" />
 
-2. r
+2. 설치를 완료했다면, "AsyncTCP" 를 설치한다
 
 <img width="158" alt="b" src="https://github.com/user-attachments/assets/63c17827-7b8f-45e4-9c8b-5efe107710aa" />
 
-3. r
+3. 코드 업로드하면 아래 사진과 같이 IP주소가 출력이된다.<br>
+코드를 인터넷 브라우저에 출력된 IP주소로 입력 후 접속한다
 
 <img width="1280" alt="c" src="https://github.com/user-attachments/assets/d5601a31-4c02-40b8-9bec-2ebff70f4b85" />
 
