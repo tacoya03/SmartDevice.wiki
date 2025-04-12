@@ -43,6 +43,7 @@
 * AP 모드는 디바이스가 무선 공유기처럼 동작하는 모드입니다.
 * 이 모드에서는 ESP32 같은 디바이스 자체가 Wi-Fi 네트워크를 생성하고, 다른 장치들이 여기에 **접속(연결)**할 수 있게 됩니다.
 
+---
 ## **주요 역할**
 ### **1. 독립적인 네트워크 구**
    * 인터넷 없이도 클라이언트와 직접 통신 가능한 환경 제공
@@ -54,6 +55,7 @@
 ### **3. 디바이스 직접 제어**
    * 스마트폰이나 노트북이 ESP 장치에 직접 접속해 센서 제어, 데이터 확인 등 가능
 
+---
 ## **주요 특징**
 ### **SSID 제공**
    * 사용자가 설정한 이름의 Wi-Fi 네트워크를 주변에 브로드캐스팅
@@ -115,7 +117,79 @@
    * 함수 또는 람다식을 통해 처리 루틴 정의
 
 ---
-# 🎯ㄴ
-## **WebServer란?**
+# 🎯Web Server 실습
+## **간단한 웹서버 구축**
+ESP32를 이용해 Wi-Fi에 연결하고, 간단한 웹서버를 만들어 클라이언트가 브라우저로 접속했을 때 "Hello from ESP32!"라는 메시지를 출력해보기<br>
 
+### ✅**실습과정**
+1. 핫스팟을 구별되어 찾기 쉽게하기 위해, 이름을 iPhone034로 변경하고 진행하였습니다.<br>
+2. 코드 업로드를 한 후, 시리얼 모니터에 출력되는 IP주소로 인터넷 브라우저에 접속해 메세지가 정상적으로 출력되는지 확인합니다<br>
+
+### ✅**실습코드**
+```
+#include <WiFi.h>        // WiFi 라이브러리를 포함합니다.
+#include <WebServer.h>   // WebServer 라이브러리를 포함합니다.
+
+const char* ssid = "iPhone034";             // 연결할 Wi-Fi의 SSID를 입력합니다.
+const char* password = "65432109";     // Wi-Fi의 비밀번호를 입력합니다.
+
+WebServer server(80);                          // 포트 번호 80을 사용하여 WebServer 객체를 생성합니다.
+
+void handleRoot() {
+  server.send(200, "text/plain", "Hello from ESP32!");   // "/" 경로에 대한 요청을 처리하는 핸들러 함수입니다.
+}
+
+void setup() {
+  Serial.begin(115200);                         // 시리얼 통신을 초기화합니다.
+
+  WiFi.begin(ssid, password);                    // Wi-Fi에 연결합니다.
+  Serial.println("Connected to WiFi");           
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.print(".");
+  }
+
+  server.on("/", handleRoot);                    // "/" 경로에 대한 요청을 handleRoot() 함수로 처리합니다.
+
+  while (WiFi.status() != WL_CONNECTED) {        // Wi-Fi 연결이 완료될 때까지 대기합니다.
+      delay(500);
+      Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("WiFi connected.");
+  Serial.println("IP address: ");
+  Serial.println(WiFi.localIP());                // Wi-Fi의 로컬 IP 주소를 출력합니다.
+
+  server.begin();                                // 서버를 시작합니다.
+}
+
+void loop() {
+  server.handleClient();                         // 클라이언트의 요청을 처리합니다.
+}
+```
+
+### ✅**실습결과**
+
+<img width="1280" alt="1" src="https://github.com/user-attachments/assets/8aecfa0b-0d73-4848-ae8b-d9c9714fbec1" />
+
+---
+## **내장 LED 제어하는 웹 서버**
+
+### ✅**실습과정**
+1. r
+
+<img width="165" alt="a" src="https://github.com/user-attachments/assets/702b74a6-f3bb-4824-abb1-c6863a02cc86" />
+
+2. r
+
+<img width="158" alt="b" src="https://github.com/user-attachments/assets/63c17827-7b8f-45e4-9c8b-5efe107710aa" />
+
+3. r
+
+<img width="1280" alt="c" src="https://github.com/user-attachments/assets/d5601a31-4c02-40b8-9bec-2ebff70f4b85" />
+
+### ✅**실습결과**
+
+https://github.com/user-attachments/assets/bbb61510-8e2e-434b-84a0-619da9218640
 
