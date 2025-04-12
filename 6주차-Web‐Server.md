@@ -1,6 +1,6 @@
 # 🎯STA(Station Mode) 모드
 ## **STA(Station Mode) 모드란?**
-   * STA 모드는 Wi-Fi 디바이스가 **무선 액세스 포인트(AP, Access Point)**에 클라이언트(혹은 단말기)로 연결되는 모드입니다.<br>
+* STA 모드는 Wi-Fi 디바이스가 **무선 액세스 포인트(AP, Access Point)**에 클라이언트(혹은 단말기)로 연결되는 모드입니다.<br>
    * 쉽게 말해, 노트북, 스마트폰, IoT 센서 등이 무선 공유기에 연결될 때의 상태를 말합니다.<br>
    * STA 모드는 IEEE 802.11 표준을 따르며, 인프라 모드(infrastructure mode)에서 동작합니다.<br>
 
