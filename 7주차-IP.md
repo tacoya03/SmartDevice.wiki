@@ -462,12 +462,13 @@ HTML 모드에서 정상적으로 출력되는 것을 확인할 수 있다.
 ---
 ## **4. URL 접속**
 ### ✅**실습과정**
-1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.<br>
-2. "Your Authtoken"에서 Authtoken 내역을 복사한다<br>
+**1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.**<br>
+**2. "Your Authtoken"에서 Authtoken 내역을 복사한다**
 
 <img width="998" alt="13" src="https://github.com/user-attachments/assets/32792915-1361-4bf8-aa76-1472028e5bd7" />
 
-3. Ngrok 인증키값 저장하기<br>
+<br><br>
+**3. Ngrok 인증키값 저장하기**<br>
 "ngrok config add-authtoken 인증키값" 명령을 프롬프트 창에서 실행하여 인증키 값을 저정해둡니다.
 
 <img width="742" alt="15" src="https://github.com/user-attachments/assets/0ee146eb-66f6-49d8-a509-46b05c01d646" />
