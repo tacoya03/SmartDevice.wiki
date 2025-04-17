@@ -156,6 +156,7 @@ void loop() {
 ---
 ## **2. Text Mode**
 온도와 습도를 TEXT모드로 출력하는 실습입니다.<br>
+코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br>
 
 ### ✅**실습준비**
 **1. 라이브러리 매니저에서 "Async TCP"를 설치한다.**
@@ -172,6 +173,10 @@ void loop() {
 
 <img width="197" alt="5" src="https://github.com/user-attachments/assets/ab8953a6-340f-4669-a4a4-d6c8359a7fe3" />
 
+<br><br>
+**⚠️한글 깨짐 오류 발생시⚠️**<br>
+"Content-Type" 항목에서 오류가 발생할 수 있습니다.<br>
+"text/plain; charset=utf-8" 위 같이 코드를 수정하면 정상적으로 출력됩니다.<br>
 
 ### ✅**실습코드**
 ```
@@ -182,8 +187,8 @@ void loop() {
 #include <DHT.h>
 
 // Wi-Fi 정보 입력
-const char* ssid = "네트워크_SSID";
-const char* password = "네트워크_비밀번호";
+const char* ssid = "iPhone034";
+const char* password = "65432109";
 
 // DHT 센서 설정
 #define DHTPIN 18
@@ -240,17 +245,17 @@ void setup() {
     msg += "온도: " + readDHTTemperature() + " °C\n";
     msg += "습도: " + readDHTHumidity() + " %\n";
     msg += "\n개별 확인: /temperature 또는 /humidity";
-    request->send(200, "text/plain", msg);
+    request->send(200, "text/plain; charset=utf-8", msg);
   });
 
   // 온도 전용 요청 처리
   server.on("/temperature", HTTP_GET, [](AsyncWebServerRequest *request){
-    request->send(200, "text/plain", readDHTTemperature());
+    request->send(200, "text/plain; charset=utf-8", readDHTTemperature());
   });
 
   // 습도 전용 요청 처리
   server.on("/humidity", HTTP_GET, [](AsyncWebServerRequest *request){
-    request->send(200, "text/plain", readDHTHumidity());
+    request->send(200, "text/plain; charset=utf-8", readDHTHumidity());
   });
 
   server.begin();
@@ -270,8 +275,7 @@ TEXT 모드로 출력하였을 때 정상적으로 출력되는 것을 확인할
 ---
 ## **3. HTML Mode**
 온도와 습도를 HTML모드로 출력해보는 실습입니다.<br>
-
-
+코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br>
 
 ### ✅**실습코드**
 ```
@@ -462,7 +466,7 @@ HTML 모드에서 정상적으로 출력되는 것을 확인할 수 있다.
 ---
 ## **4. URL 접속**
 ### ✅**실습과정**
-**1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.**<br>
+**1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.**<br><br>
 **2. "Your Authtoken"에서 Authtoken 내역을 복사한다**
 
 <img width="998" alt="13" src="https://github.com/user-attachments/assets/32792915-1361-4bf8-aa76-1472028e5bd7" />
