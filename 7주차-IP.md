@@ -62,16 +62,3 @@ IP는 **모든 장치에 고유한 주소(IP 주소)**를 부여하여 서로를
 장치(네트워크 카드)에 부여된 고유한 하드웨어 주소입니다. IP는 논리적 주소, MAC은 물리적 주소입니다.
 
 ---
-✅ IP 관련 용어들
-**1. DNS (Domain Name System)**
-사람이 기억하기 쉬운 주소(ex: google.com)를 IP 주소로 변환<br><br>
-
-**2. NAT (Network Address Translation)**
-사설 IP ↔ 공인 IP 변환<br><br>
-
-**3. Subnetting**
-네트워크를 효율적으로 나누는 기술<br><br>
-
-**4. MAC 주소**
-하드웨어 고유 식별자, IP보다 더 하드웨어에 밀접함
-
