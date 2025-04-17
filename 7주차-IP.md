@@ -49,16 +49,16 @@ IP는 **모든 장치에 고유한 주소(IP 주소)**를 부여하여 서로를
 
 ---
 ### ✅ 함께 알아두면 좋은 개념들
-* **DNS (Domain Name System)**
+* **DNS (Domain Name System)**<br>
 사람이 이해하기 쉬운 도메인 이름(ex: google.com)을 IP 주소로 변환해주는 시스템입니다.
 
-* **NAT (Network Address Translation)**
+* **NAT (Network Address Translation)**<br>
 사설 IP 주소를 공인 IP 주소로 변환하거나 그 반대를 수행하여, 여러 장치가 하나의 공인 IP를 공유할 수 있게 해줍니다.
 
-* **서브넷팅 (Subnetting)**
+* **서브넷팅 (Subnetting)**<br>
 하나의 네트워크를 **여러 개의 작은 네트워크(서브넷)**으로 나누는 기술입니다.
 
-* **MAC 주소**
+* **MAC 주소**<br>
 장치(네트워크 카드)에 부여된 고유한 하드웨어 주소입니다. IP는 논리적 주소, MAC은 물리적 주소입니다.
 
 ---
