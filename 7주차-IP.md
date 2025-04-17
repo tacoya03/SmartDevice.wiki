@@ -176,7 +176,7 @@ void loop() {
 <br><br>
 **⚠️한글 깨짐 오류 발생시⚠️**<br>
 "Content-Type" 항목에서 오류가 발생할 수 있습니다.<br>
-"text/plain; charset=utf-8" 위 같이 코드를 수정하면 정상적으로 출력됩니다.<br>
+"text/plain; charset=utf-8" 위 같이 코드를 수정하면 정상적으로 출력됩니다.<br><br>
 
 ### ✅**실습코드**
 ```
@@ -269,7 +269,7 @@ void loop() {
 ### ✅**실습결과**
 TEXT 모드로 출력하였을 때 정상적으로 출력되는 것을 확인할 수 있다.
 
-<img width="1280" alt="10" src="https://github.com/user-attachments/assets/d3c7ce4a-e45e-435e-bef6-5fd430ca6df0" />
+<img width="640" alt="18" src="https://github.com/user-attachments/assets/dd970b95-5878-4325-b638-5a101cd6754e" />
 
 
 ---
