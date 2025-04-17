@@ -158,17 +158,17 @@ void loop() {
 온도와 습도를 TEXT모드로 출력하는 실습입니다.<br>
 
 ### ✅**실습준비**
-1. 라이브러리 매니저에서 "Async TCP"를 설치한다.
+**1. 라이브러리 매니저에서 "Async TCP"를 설치한다.**
 
 <img width="200" alt="4" src="https://github.com/user-attachments/assets/1d4dbfc9-d57d-415e-8504-289a42d61dc6" />
 
 <br><br>
-2. 라이브러리 매니저에서 "ESPAsyncWebSrv"를 설치한다.
+**2. 라이브러리 매니저에서 "ESPAsyncWebSrv"를 설치한다.**
 
 <img width="206" alt="3" src="https://github.com/user-attachments/assets/baea0c86-f4cc-4143-bea6-b5d8210059ba" />
 
 <br><br>
-3. 라이브러리 매니저에서 "Adafruit Unified Sensor"를 설치한다.
+**3. 라이브러리 매니저에서 "Adafruit Unified Sensor"를 설치한다.**
 
 <img width="197" alt="5" src="https://github.com/user-attachments/assets/ab8953a6-340f-4669-a4a4-d6c8359a7fe3" />
 
