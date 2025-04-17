@@ -63,8 +63,8 @@ IP는 **모든 장치에 고유한 주소(IP 주소)**를 부여하여 서로를
 
 ---
 ✅ IP 관련 용어들
-**DNS (Domain Name System)** <br>
-사람이 기억하기 쉬운 주소(ex: google.com)를 IP 주소로 변환<br><br>
+**DNS (Domain Name System)**
+<br>사람이 기억하기 쉬운 주소(ex: google.com)를 IP 주소로 변환<br><br>
 
 **NAT (Network Address Translation)**<br>
 사설 IP ↔ 공인 IP 변환<br><br>
