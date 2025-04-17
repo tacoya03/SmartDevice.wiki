@@ -162,14 +162,17 @@ void loop() {
 
 <img width="200" alt="4" src="https://github.com/user-attachments/assets/1d4dbfc9-d57d-415e-8504-289a42d61dc6" />
 
+<br>
 2. 라이브러리 매니저에서 "ESPAsyncWebSrv"를 설치한다.
 
 <img width="206" alt="3" src="https://github.com/user-attachments/assets/baea0c86-f4cc-4143-bea6-b5d8210059ba" />
 
+<br>
 3. 라이브러리 매니저에서 "Adafruit Unified Sensor"를 설치한다.
 
 <img width="197" alt="5" src="https://github.com/user-attachments/assets/ab8953a6-340f-4669-a4a4-d6c8359a7fe3" />
 
+<br>
 
 ### ✅**실습코드**
 ```
