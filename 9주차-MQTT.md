@@ -72,6 +72,7 @@ Topic | 메시지를 구분하는 문자열 주소 체계 (예: home/temperature
    * **C:** paho.mqtt.c
    * **Java:** eclipse-paho
 
+---
 # 🎯MQTT 실습
 ## **1. 초음파 센서 거리 측정**
 ESP32에 초음파 센서를 연결하여 거리 측정해보는 실습입니다.<br>
