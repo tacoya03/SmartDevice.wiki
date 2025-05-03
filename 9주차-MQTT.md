@@ -254,10 +254,11 @@ float readUltrasonicSensor() {
 
 3. "user1/esp32/ultra" 경로로 접속하고 초음파센서가 정상적으로 작동하는지 확인합니다.
 
-https://github.com/user-attachments/assets/b9eb1cb3-e8ee-4d82-98e6-4081d7a6aeac
+<img width="759" alt="c1" src="https://github.com/user-attachments/assets/febe81b3-175a-49fb-ac82-d8714e1b0fbf" />
 
 ### ✅**실습결과**
 
+https://github.com/user-attachments/assets/ff98d5ca-a2ad-4d8e-84dc-823bbc8dbc3c
 
 ## **3. 능동 부저 제어**
 ### ✅**실습코드**
