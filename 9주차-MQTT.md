@@ -75,10 +75,10 @@ Topic | 메시지를 구분하는 문자열 주소 체계 (예: home/temperature
 ---
 # 🎯MQTT 실습
 ## **1. 초음파 센서 거리 측정**
-ESP32에 초음파 센서를 연결하여 거리 측정해보는 실습입니다.<br>
+* ESP32에 초음파 센서를 연결하여 거리 측정해보는 실습입니다.
 
 ### ✅**실습 준비물**
-ESP32, ESP32 확장 실드, 초음파 센서
+**ESP32, ESP32 확장 실드, 초음파 센서**
 
 ### ✅**회로연결**
 
@@ -129,8 +129,9 @@ void loop() {
 
 ---
 ## **2. 초음파 센서값 (Publish)**
+* **"MQTT Explorer" 프로그램을 이용하여 초음파 센서값을 출력하여 확인해보는 실습입니다.**
 ### ✅**실습준비**
-아래 사진과 같이 라이브러리 매니저에서 "Pubsubclient"를 설치한다<br>
+**아래 사진과 같이 라이브러리 매니저에서 "Pubsubclient"를 설치한다.**<br>
 
 <img width="227" alt="b" src="https://github.com/user-attachments/assets/91e7e265-e609-47b0-9230-f8df774a9fb2" />
 
@@ -245,10 +246,10 @@ float readUltrasonicSensor() {
 ```
 
 ### ✅**실습과정**
-**1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.**<br><br>
-**2. 아래 사진과 같이 Name을 "초음파센서" 지정.**<br>
-**2-1. MQTT Server(Host)를 "test.mosquitto.org" 지정.**<br>
-**2-2. Port는 "1883"을 입력하고 CONNECT 클릭**
+* **1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.**<br><br>
+* **2. 아래 사진과 같이 Name을 "초음파센서" 지정.**<br>
+* **2-1. MQTT Server(Host)를 "test.mosquitto.org" 지정.**<br>
+* **2-2. Port는 "1883"을 입력하고 CONNECT 클릭**
 
 <img width="759" alt="d" src="https://github.com/user-attachments/assets/0eea6024-a899-4f5c-a2e2-79123f8e7d4a" />
 
@@ -262,6 +263,11 @@ float readUltrasonicSensor() {
 https://github.com/user-attachments/assets/ff98d5ca-a2ad-4d8e-84dc-823bbc8dbc3c
 
 ## **3. 능동 부저 제어**
+* **부저가 0.5초간 삐- 소리를 울리고, 1초간 꺼진 상태로 유지하는 행동을 반복하는 실습입니다.**
+### ✅**회로연결**
+
+<img width="920" alt="f" src="https://github.com/user-attachments/assets/c67aed27-190c-4d2c-967a-d0251ab7df51" />
+
 ### ✅**실습코드**
 ```
 const int buzzerPin = 2; //led 핀 번호 설절
@@ -280,7 +286,7 @@ void loop (){
 
 ### ✅**실습결과**
 
-
+https://github.com/user-attachments/assets/edaabbed-37c4-41b7-9527-1c35071628f7
 
 ## **4. 능동 부저 (Subcriber)**
 ### ✅**실습코드**
