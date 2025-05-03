@@ -263,6 +263,7 @@ float readUltrasonicSensor() {
 
 https://github.com/user-attachments/assets/ff98d5ca-a2ad-4d8e-84dc-823bbc8dbc3c
 
+---
 ## **3. 능동 부저 제어**
 **부저가 0.5초간 삐- 소리를 울리고, 1초간 꺼진 상태로 유지하는 행동을 반복하는 실습입니다.**<br><br>
 
@@ -290,6 +291,7 @@ void loop (){
 
 https://github.com/user-attachments/assets/edaabbed-37c4-41b7-9527-1c35071628f7
 
+---
 ## **4. 능동 부저 (Subcriber)**
 **"MQTT Explorer" 프로그램을 활용하여 부저 소리 제어하는 실습입니다.**<br><br>
 
