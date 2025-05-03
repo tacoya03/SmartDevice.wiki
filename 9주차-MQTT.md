@@ -289,6 +289,8 @@ void loop (){
 https://github.com/user-attachments/assets/edaabbed-37c4-41b7-9527-1c35071628f7
 
 ## **4. 능동 부저 (Subcriber)**
+* **"MQTT Explorer" 프로그램을 활용하여 부저 소리 제어하는 실습입니다.**
+
 ### ✅**실습코드**
 ```
 #include <WiFi.h>
@@ -386,4 +388,8 @@ void reconnect(){
 ```
 
 ### ✅**실습결과**
+* **1을 입력하였을 때 삐- 소리가 출력된다.**
+* **0을 입력하였을 때 꺼지는 것을 확인할 수 있다**
+
+https://github.com/user-attachments/assets/0b6bab24-bfaa-4b52-a3f1-2f3ead42373a
 
