@@ -140,8 +140,8 @@ void loop() {
 #include <PubSubClient.h>  //MQTT 프로토콜을 사용하기 위한 라이브러리
 
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
-const char* ssid = "Your_SSID";          // 사용하는 WiFi 네트워크 이름 (SSID)
-const char* password = "Your_Password";  // 사용하는 WiFi 네트워크 비밀번호
+const char* ssid = "iPhone034";          // 사용하는 WiFi 네트워크 이름 (SSID)
+const char* password = "65432109";  // 사용하는 WiFi 네트워크 비밀번호
 
 const int trigPin = 12;  // 초음파 센서의 트리거 핀
 const int echoPin = 14;  // 초음파 센서의 에코 핀
@@ -243,6 +243,17 @@ float readUltrasonicSensor() {
   return distance;
 }
 ```
+
+### ✅**실습과정**
+1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.<br>
+2. 아래 사진과 같이 Name을 "초음파센서" 지정.<br>
+2-1. MQTT Server(Host)를 "test.mosquitto.org" 지정.
+2-2. Port는 "1883"을 입력하고 CONNECT 클릭
+
+<img width="759" alt="d" src="https://github.com/user-attachments/assets/0eea6024-a899-4f5c-a2e2-79123f8e7d4a" />
+
+3. "user1/esp32/ultra" 경로로 접속하고 초음파센서가 정상적으로 작동하는지 확인합니다.
+
 
 ### ✅**실습결과**
 
