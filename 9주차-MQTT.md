@@ -252,6 +252,7 @@ float readUltrasonicSensor() {
 
 <img width="759" alt="d" src="https://github.com/user-attachments/assets/0eea6024-a899-4f5c-a2e2-79123f8e7d4a" />
 
+<br>
 3. "user1/esp32/ultra" 경로로 접속하고 초음파센서가 정상적으로 작동하는지 확인합니다.
 
 <img width="759" alt="c1" src="https://github.com/user-attachments/assets/febe81b3-175a-49fb-ac82-d8714e1b0fbf" />
