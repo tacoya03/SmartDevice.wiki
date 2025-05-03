@@ -245,15 +245,15 @@ float readUltrasonicSensor() {
 ```
 
 ### ✅**실습과정**
-1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.<br>
-2. 아래 사진과 같이 Name을 "초음파센서" 지정.<br>
-2-1. MQTT Server(Host)를 "test.mosquitto.org" 지정.<br>
-2-2. Port는 "1883"을 입력하고 CONNECT 클릭
+**1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.**<br><br>
+**2. 아래 사진과 같이 Name을 "초음파센서" 지정.**<br>
+**2-1. MQTT Server(Host)를 "test.mosquitto.org" 지정.**<br>
+**2-2. Port는 "1883"을 입력하고 CONNECT 클릭**
 
 <img width="759" alt="d" src="https://github.com/user-attachments/assets/0eea6024-a899-4f5c-a2e2-79123f8e7d4a" />
 
 <br><br>
-3. "user1/esp32/ultra" 경로로 접속하고 초음파센서가 정상적으로 작동하는지 확인합니다.
+**3. "user1/esp32/ultra" 경로로 접속하고 초음파센서가 정상적으로 작동하는지 확인합니다.**
 
 <img width="759" alt="c1" src="https://github.com/user-attachments/assets/febe81b3-175a-49fb-ac82-d8714e1b0fbf" />
 
