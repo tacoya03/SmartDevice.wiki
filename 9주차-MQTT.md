@@ -129,7 +129,11 @@ void loop() {
 
 ---
 ## **2. 초음파 센서값 (Publish)**
-**"MQTT Explorer" 프로그램을 이용하여 초음파 센서값을 출력하여 확인해보는 실습입니다.**<br><br>
+**"MQTT Explorer" 프로그램을 이용하여 초음파 센서값을 출력하여 확인해보는 실습입니다.**
+
+https://mqtt-explorer.com/
+
+<br><br>
 
 ### ✅**실습준비**
 **아래 사진과 같이 라이브러리 매니저에서 "Pubsubclient"를 설치한다.**<br>
