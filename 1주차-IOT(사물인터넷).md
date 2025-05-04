@@ -1,7 +1,20 @@
-## **1. IoT(사물인터넷)의 구조와 동작 원리**  
+# 🎯 IOT 및 스마트 디바이스
+## IoT(사물인터넷)
+### 🔍 IOT란?
+**사물인터넷(IoT)은 인터넷을 통해 사물들이 서로 연결되어 데이터를 수집하고 공유하며, 이를 바탕으로 자동화와 지능형 서비스를 가능하게 하는 기술입니다.**
 
-### **✅ IoT의 구조 (4단계 구성)**  
+### 🔍 IOT의 특징
+특징 | 설명
+-- | --
+연결성(Connectivity) | 사물들이 인터넷 또는 로컬 네트워크를 통해 서로 연결됩니다.
+자동화 및 제어 | 인간의 개입 없이 자동으로 동작하거나 원격 제어가 가능합니다.
+실시간 데이터 수집 | 센서를 통해 다양한 데이터를 실시간으로 수집하고 분석할 수 있습니다.
+지능형 서비스 | 수집된 데이터를 바탕으로 예측, 최적화, 의사결정을 자동으로 수행합니다.
+규모 확장성 | 수많은 장치가 네트워크에 연결되어도 시스템 확장이 용이합니다.
+
+### **🔍 IoT의 구조 (4단계 구성)**  
 IoT(Internet of Things, 사물인터넷)는 **센서를 활용하여 데이터를 수집하고, 네트워크를 통해 전송하며, 클라우드에서 분석 후, 사용자에게 실행 결과를 제공하는 시스템**입니다.  
+
 ![](https://private-user-images.githubusercontent.com/29499419/413509185-3257a6ee-1e1f-4336-b7f4-d51fbac0be11.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDEzNDc5MDYsIm5iZiI6MTc0MTM0NzYwNiwicGF0aCI6Ii8yOTQ5OTQxOS80MTM1MDkxODUtMzI1N2E2ZWUtMWUxZi00MzM2LWI3ZjQtZDUxZmJhYzBiZTExLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzA3VDExNDAwNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWQ3NDg5ZjViY2ZjNjI5YTkxNDFjODc5OWM0NTk0MDlmY2JkMWE1MTYwOWM5ZGJlYTAwNzkxYjg4NzYwMmUzMDgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.p2e13PumH1eRg8fp6tjslgRUehI4Au0YdNED__rDNjM)
 
 ### **🔹 IoT 시스템의 4가지 주요 요소**  
