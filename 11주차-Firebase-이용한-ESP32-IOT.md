@@ -140,24 +140,24 @@ IoT/임베디드 시스템 | 센서 기록, 주기적 통신, RTC 없이 시간 
 
 ### ✅**실습 준비**
 1. "https://firebase.google.com/?hl=ko" 사이트에서 "ESP32-LED"라는 프로젝트 생성
-2. 데이터베이스를 생성한다
-3. Database의 읽기, 쓰기 규칙을 아래와 같이 설정한다
+<br>2. 데이터베이스를 생성한다
+<br>3. Database의 읽기, 쓰기 규칙을 아래와 같이 설정한다
 
 <img width="1280" alt="d3" src="https://github.com/user-attachments/assets/3568cd2e-df63-4fa9-93f5-df8338931a22" />
 
-4. "Realtime Database" 창에서 데이터 부분 링크를 복사한다
+<br>4. "Realtime Database" 창에서 데이터 부분 링크를 복사한다
 
 <img width="1280" alt="b6" src="https://github.com/user-attachments/assets/1f61a559-bfaa-4006-a911-651ad11c08bf" />
 
-5. "로그인 방법" 창에서 익명을 사용 설정한다
+<br>5. "로그인 방법" 창에서 익명을 사용 설정한다
 
 <img width="1280" alt="b5" src="https://github.com/user-attachments/assets/54df0dd9-1ac4-4c2c-9fec-39c927a2a038" />
 
-6. "프로젝트 설정" 에서 "웹 API키" 복사한다
+<br>6. "프로젝트 설정" 에서 "웹 API키" 복사한다
 
 <img width="1280" alt="b7" src="https://github.com/user-attachments/assets/a444eff6-70c5-4d46-8c89-94e40d89d797" />
 
-7. "라이브 매니저" 에서 "Firebase ESP32 Client" 설치한다
+<br>7. "라이브 매니저" 에서 "Firebase ESP32 Client" 설치한다
 
 <img width="203" alt="b8" src="https://github.com/user-attachments/assets/65da095c-39c1-4e55-b7f3-72651479f72a" />
 
@@ -280,7 +280,7 @@ void loop() {
 ```
 
 ### ✅**실습결과**
-**1 입력 시 LED가 켜지고 0, 입력 시 불이 꺼지는것을 확인할 수 있다**
+**1 입력 시 LED가 켜지고, 0 입력 시 불이 꺼지는것을 확인할 수 있다**
 
 https://github.com/user-attachments/assets/b33102cf-a6df-487b-8f54-a2795bbdc7c2
 
