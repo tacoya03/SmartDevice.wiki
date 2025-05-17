@@ -291,7 +291,7 @@ https://github.com/user-attachments/assets/b33102cf-a6df-487b-8f54-a2795bbdc7c2
 **빛 감지 센서 값을 일정 시간 간격으로 읽어오는 실습**<br><br>
 
 ### ✅**실습 준비물**
-**ESP32, ESP32 확장 실드, 빛 감지 센서**
+**ESP32, ESP32 확장 실드, 빛 감지 센서**<br>
 
 ### ✅**회로연결**
 
