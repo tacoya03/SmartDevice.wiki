@@ -69,7 +69,7 @@ Google 종속성 | Google 서비스에 강하게 의존함 → 벤더 락인(Ven
 * Firebase의 DB, Storage 등은 Security Rules를 통해 접근 제어 가능
 * OAuth2, 토큰 기반 인증 지원
 
-2. **로컬 개발**<br>
+**2. 로컬 개발**<br>
 * Firebase Emulator Suite를 사용하면 로컬에서 Authentication, Firestore, Functions 등을 테스트 가능
 
 ---
