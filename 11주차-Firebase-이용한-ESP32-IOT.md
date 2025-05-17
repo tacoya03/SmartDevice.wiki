@@ -139,9 +139,11 @@ IoT/임베디드 시스템 | 센서 기록, 주기적 통신, RTC 없이 시간 
 **Firebase의 LedState값에 따라 ESP32의 내장 LED가 켜고 꺼짐을 확인하는 실습**<br><br>
 
 ### ✅**실습 준비**
-1. "https://firebase.google.com/?hl=ko" 사이트에서 "ESP32-LED"라는 프로젝트 생성
-<br>2. 데이터베이스를 생성한다
-<br>3. Database의 읽기, 쓰기 규칙을 아래와 같이 설정한다
+1. "https://firebase.google.com/?hl=ko" 사이트에서 "ESP32-LED"라는 프로젝트 생성<br>
+
+2. 데이터베이스를 생성한다<br>
+
+3. Database의 읽기, 쓰기 규칙을 아래와 같이 설정한다
 
 <img width="1280" alt="d3" src="https://github.com/user-attachments/assets/3568cd2e-df63-4fa9-93f5-df8338931a22" />
 
