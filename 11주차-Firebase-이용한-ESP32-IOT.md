@@ -634,28 +634,28 @@ void loop() {
 ### ✅**실습준비**
 **1. "https://firebase.google.com/docs/cli?hl=ko" 사이트에서 본인 운영체제에 맞는 CLI 바이너리를 설치한다.**
 
-2. 로그인 메시지 발생하고 Firebase 프롬프트를 통해 실습을 진행한다.
+<br>2. 로그인 메시지 발생하고 Firebase 프롬프트를 통해 실습을 진행한다.
 <img width="921" alt="c2" src="https://github.com/user-attachments/assets/94cde716-d7db-43f2-bb05-4ba93d24025c" />
 
-3. "cd" 명령어를 사용하여 위치 이동 후, "mkdir" 명령어를 사용하여 폴더 생성, 다시 "cd" 명령어를 사용하여 생성한 프로젝트로 이동한다
+<br>3. "cd" 명령어를 사용하여 위치 이동 후, "mkdir" 명령어를 사용하여 폴더 생성, 다시 "cd" 명령어를 사용하여 생성한 프로젝트로 이동한다
 
 <img width="921" alt="c3" src="https://github.com/user-attachments/assets/066b10c2-00b5-4139-9153-3b412f480381" />
 
-4. "firebase projects"list" 입력하고 리스트를 확인한다.
+<br>4. "firebase projects"list" 입력하고 리스트를 확인한다.
 
 <img width="689" alt="c4" src="https://github.com/user-attachments/assets/46f30f18-00e5-4d43-9867-cc73bd32f006" />
 
-5. "firebase init" 입력하고 프로젝트 및 Hosting 설정을 진행한다.
+<br>5. "firebase init" 입력하고 프로젝트 및 Hosting 설정을 진행한다.
 
 <img width="893" alt="c5" src="https://github.com/user-attachments/assets/9f407a33-6a75-447d-a49f-d0434f4cdd5a" />
 
-6. 첫번째 질문에는 "public", 두번째 질문에는 "n" 세번째 질문에는 "n"을 입력한다.
+<br>6. 첫번째 질문에는 "public", 두번째 질문에는 "n" 세번째 질문에는 "n"을 입력한다.
 
 <img width="730" alt="c6" src="https://github.com/user-attachments/assets/4cd68176-bcb0-454a-9e0b-06fd1ecd8e30" />
 
-7. 전 실습에서 작성하던 "index.html" 파일을 전에 생성한 "project" 폴더 안에있는 "public" 폴더에 덮어쓰기 한다.
+<br>7. 전 실습에서 작성하던 "index.html" 파일을 전에 생성한 "project" 폴더 안에있는 "public" 폴더에 덮어쓰기 한다.<br>
 
-8. "firebase deploy" 입력하고 출력된 URL을 복사하여 인터넷 브라우저에 붙여넣는다.
+<br>8. "firebase deploy" 입력하고 출력된 URL을 복사하여 인터넷 브라우저에 붙여넣는다.
 
 <img width="676" alt="c7" src="https://github.com/user-attachments/assets/630533cc-e7ba-408c-afa6-272076d123db" />
 
