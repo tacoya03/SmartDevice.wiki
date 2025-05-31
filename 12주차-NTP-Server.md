@@ -64,7 +64,8 @@ void loop() {
 
 ![스크린샷 2025-05-28 143609](https://github.com/user-attachments/assets/8eab026f-cf38-467f-8abf-f0dfecab144a)
 
-<br>**2. void loop() 첫 번째 구문을 해석하자면**<br>
+<br>**2. void loop() 구문 분석**<br>
+**2-1. void loop() 첫 번째 구문을 해석하자면**<br>
 
 ~~~
   display.setTextSize(1); 
@@ -80,7 +81,7 @@ void loop() {
 
 **라고 해석 할 수 있다**<br><br>
 
-**2. void loop() 두 번째 구문을 해석하자면**<br>
+**2-2. void loop() 두 번째 구문을 해석하자면**<br>
 
 ~~~
   display.setTextSize(2);
