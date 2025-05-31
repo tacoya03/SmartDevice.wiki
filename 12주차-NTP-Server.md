@@ -159,9 +159,7 @@ void loop() {
 * 텍스트의 시작 위치: **(0, 0) <- 좌측 상단 모서리 위치**
 * 출력 문자: **Hello, World**
 
-**라고 해석 할 수 있다**<br><br>
-
-**2-2. void loop() 두 번째 구문을 해석하자면**<br>
+<br>**2-2. void loop() 두 번째 구문을 해석하자면**<br>
 
 ~~~
   display.setTextSize(2);
