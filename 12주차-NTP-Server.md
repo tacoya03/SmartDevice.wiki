@@ -59,10 +59,49 @@ void loop() {
 }
 ~~~
 
+### ✅**실습과정**
+**1. 라이브러리 매니저에서 "Adafruit SSD 1306" 설치한다**
+
+![스크린샷 2025-05-28 143609](https://github.com/user-attachments/assets/8eab026f-cf38-467f-8abf-f0dfecab144a)
+
+<br>**2. void loop() 첫 번째 구문을 해석하자면**<br>
+
+~~~
+  display.setTextSize(1); 
+  display.setTextColor(WHITE); 
+  display.setCursor(0, 0);
+  display.println("Hello, World!");
+~~~
+
+* 텍스트 사이즈: **1 (기본크기)**
+* 텍스트 컬러: **켜짐(White)**
+* 텍스트의 시작 위치: **(0, 0) <- 좌측 상단 모서리 위치**
+* 출력 문자: **Hello, World**
+
+**라고 해석 할 수 있다**<br><br>
+
+**2. void loop() 두 번째 구문을 해석하자면**<br>
+
+~~~
+  display.setTextSize(2);
+  display.setTextColor(WHITE);
+  display.setCursor(0, 15);
+  display.println("Hello, World");
+~~~
+
+* 텍스트 사이즈: **2 (텍스트 크기 2배 확)**
+* 텍스트 컬러: **켜짐 (White)**
+* 텍스트의 시작 위치: **(0, 15) <- 왼쪽에서 0px, 위에서 15px 아래 위**
+* 출력 문자: **Hello, World**
+
+<br>✔️ **참고하면 좋은 점**<br>
+* 대부분의 OLED는 흑백이기 때문에, **WHITE는 켜진 상태**를 의미합니다.<br>
+* 반대로 **black은 꺼진 상태** 의미합니다.
+
 ### 🔥**실습결과**
+**첫째 줄과 둘째 줄에 각각 다른 크기에 "Hello, World!"가 출력되는 것을 확인할 수 있다.**
 
 ![a1](https://github.com/user-attachments/assets/0f239aba-aed0-487b-982c-22dd2d146a52)
-
 
 ---
 ## ⭐ OLED 디스플레이에 현재시간 나타내기
@@ -184,5 +223,7 @@ void loop() {
 ~~~
 
 ### 🔥**실습결과**
+OLED 보드 첫째 줄에 **현재 시간 시/분/초**가 표시되고,<br>
+둘째 줄에 **금일 날짜 일/월/년**이 출력된다.
 
 https://github.com/user-attachments/assets/2495435c-c5e5-44db-ac23-80c6ba516051
