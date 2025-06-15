@@ -113,11 +113,13 @@ IP는 모든 장치에 고유한 주소(IP 주소)를 부여하여 서로를 식
 
 <img width="965" alt="12" src="https://github.com/user-attachments/assets/221f330b-555d-4ca8-80dd-44ec330fb75e" />
 
+---
 ### ✅실습준비
 아래 사진처럼 라이브 매니저에서 "DHT sensor library"를 설치한다
 
 <img width="203" alt="6" src="https://github.com/user-attachments/assets/0e4a0097-dfd9-4957-b262-98f560fa5dfd" />
 
+---
 ### ✅실습코드
 
 ```
@@ -151,6 +153,7 @@ void loop() {
 }
 ```
 
+---
 ### 🔥 실습결과
 시리얼 모니터를 통해 현재 온도와 습도값이 출력되는 것을 확인할 수 있다.
 
@@ -285,6 +288,7 @@ TEXT 모드로 출력하였을 때 정상적으로 출력되는 것을 확인할
 코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br><br>
 
 ### ✅ 실습코드
+
 ```
 #include <WiFi.h>
 #include <AsyncTCP.h>
@@ -464,11 +468,11 @@ void loop(){
 
 ```
 
+---
 ### 🔥 실습결과
 HTML 모드에서 정상적으로 출력되는 것을 확인할 수 있다.
 
 <img width="1280" alt="8" src="https://github.com/user-attachments/assets/489e31b2-f6fe-43b2-aadc-8a5a5863b1dc" />
-
 
 ---
 ---
@@ -476,6 +480,8 @@ HTML 모드에서 정상적으로 출력되는 것을 확인할 수 있다.
 
 ### ✅ 실습 과정
 **1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.**<br>
+
+---
 **2. "Your Authtoken"에서 Authtoken 내역을 복사한다**
 
 <img width="998" alt="13" src="https://github.com/user-attachments/assets/32792915-1361-4bf8-aa76-1472028e5bd7" />
@@ -494,5 +500,3 @@ URL에 정상적으로 접속되는 것을 확인할 수 있다.
 
 
 ![17](https://github.com/user-attachments/assets/9f1acb45-1c3c-4cd4-9a9a-0b43c876e883)
-
-
