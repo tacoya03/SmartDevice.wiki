@@ -56,9 +56,9 @@
 ![KakaoTalk_20250315_172929794](https://github.com/user-attachments/assets/79fd06d1-92f5-43af-92dd-4ca02c1251f8)
 
 ---
+---
 ## 📂 LED 점멸속도 조절 (추가실습)
 
----
 ### ✅ 추가실습
 * **delay(500)으로 변경**했을 때 점멸 속도가 빨라졌다
 * **delay(2000)으로 변경**했을 때 점멸 속도가 느려졌다
@@ -66,7 +66,7 @@
 <img width="847" alt="8" src="https://github.com/user-attachments/assets/05b4a122-dfe1-48ca-b289-7cb4b182f14c" />
 
 ---
-🔥 실습결과
-아래 영상은 delay(500) 설정하였을 때 결과입니다
+### 🔥 실습결과
+* 아래 영상은 **delay(500) 설정**하였을 때 결과입니다
 
 ![KakaoTalk_20250315_184917805](https://github.com/user-attachments/assets/3ebb5e9f-58a7-47f7-9b68-e3ea2f042735)
