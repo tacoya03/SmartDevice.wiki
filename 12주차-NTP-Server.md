@@ -2,6 +2,7 @@
 
 ## 📂 NTP Server
 
+---
 ### 🔍 NTP Server란?
 **NTP(Network Time Protocol) Server는 컴퓨터 시스템 간에 시간을 동기화(synchronize) 하기 위해 사용하는 서버입니다.**<br>
 **여러 장비의 시계가 정확히 같은 시간을 유지할 수 있도록 도와주며, TCP/IP 프로토콜군에 속해 있습니다.**
