@@ -85,18 +85,20 @@ IoT 시스템 | 여러 장비의 이벤트 시각 동기화
    * **pool.ntp.org** (가장 널리 쓰이는 공개 풀)
 
 ---
+---
 # 🎯 OLED 디스플레이
 
 ## ⭐ OLED 디스플레이에 문자 출력해보기
 
-### ✅**회로연결**
+---
+### ✅ 회로연결
 
 ![스크린샷 2025-05-31 112005](https://github.com/user-attachments/assets/a7cab1d4-f050-44d4-ba98-7ad040e3860b)
 
 ---
-### ✅**실습코드**
+### ✅ 실습코드
 
-~~~
+```
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
@@ -137,23 +139,24 @@ void loop() {
   display.display();
   delay(2000);
 }
-~~~
+```
 
 ---
-### ✅**실습과정**
+### ✅ 실습과정
 **1. 라이브러리 매니저에서 "Adafruit SSD 1306" 설치한다**
 
 ![스크린샷 2025-05-28 143609](https://github.com/user-attachments/assets/8eab026f-cf38-467f-8abf-f0dfecab144a)
 
-<br>**2. void loop() 구문 분석**<br><br>
+---
+**2. void loop() 구문 분석**<br><br>
 **2-1. void loop() 첫 번째 구문을 해석하자면**<br>
 
-~~~
+```
   display.setTextSize(1); 
   display.setTextColor(WHITE); 
   display.setCursor(0, 0);
   display.println("Hello, World!");
-~~~
+```
 
 * 텍스트 사이즈: **1 (기본크기)**
 * 텍스트 컬러: **켜짐(White)**
@@ -162,12 +165,12 @@ void loop() {
 
 <br>**2-2. void loop() 두 번째 구문을 해석하자면**<br>
 
-~~~
+```
   display.setTextSize(2);
   display.setTextColor(WHITE);
   display.setCursor(0, 15);
   display.println("Hello, World");
-~~~
+```
 
 * 텍스트 사이즈: **2 (텍스트 크기 2배 확)**
 * 텍스트 컬러: **켜짐 (White)**
@@ -179,17 +182,18 @@ void loop() {
 * 반대로 **black은 꺼진 상태** 의미합니다.
 
 ---
-### 🔥**실습결과**
+### 🔥 실습결과
 **첫째 줄과 둘째 줄에 각각 다른 크기에 "Hello, World!"가 출력되는 것을 확인할 수 있다.**
 
 ![a1](https://github.com/user-attachments/assets/0f239aba-aed0-487b-982c-22dd2d146a52)
 
 ---
-## ⭐ OLED 디스플레이에 시간 나타내기
+---
+## ⭐ OLED 디스플레이에 시간 나타내기<br><br>
 
-### ✅**실습코드**
+### ✅ 실습코드
 
-~~~
+```
 #include <WiFi.h>  // WiFi 통신을 위한 라이브러리
 #include <time.h>  // 시간과 관련된 함수를 위한 라이브러리
 
@@ -301,7 +305,7 @@ void loop() {
 
   delay(1000);
 }
-~~~
+```
 
 ---
 ### 🔥**실습결과**
