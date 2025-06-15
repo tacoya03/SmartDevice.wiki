@@ -1,9 +1,9 @@
-# 스마트 디바이스 보고서
+# ✍️ 스마트 디바이스 보고서
 
-## 컴퓨터공학과 / 202210111 / 김성민
+## ⭐️컴퓨터공학과 / 202210111 / 김성민
 
 ---
-### 1주차
+### 💻1주차
 [1주차 IOT(사물인터넷)](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-IOT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7))<br>
 [1주차 스마트 디바이스](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
 
