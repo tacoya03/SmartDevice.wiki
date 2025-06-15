@@ -3,7 +3,7 @@
 ## 컴퓨터공학과 / 202210111 / 김성민
 
 ---
-[1주차 IOT(사물인터넷)](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-IOT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7))
+[1주차 IOT(사물인터넷)](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-IOT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7))<br>
 [1주차 스마트 디바이](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
 [2주차 Arduino IDE 및 ESP32](https://github.com/tacoya03/Sd_Study/wiki/2%EC%A3%BC%EC%B0%A8-Arduino-IDE-%EB%B0%8F-ESP32)
 [2주차 Blink 이용하여 LED 점멸시키기](https://github.com/tacoya03/Sd_Study/wiki/2%EC%A3%BC%EC%B0%A8-Blink-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-LED-%EC%A0%90%EB%A9%B8%EC%8B%9C%ED%82%A4%EA%B8%B0)
