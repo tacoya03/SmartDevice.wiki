@@ -3,16 +3,21 @@
 ## 컴퓨터공학과 / 202210111 / 김성민
 
 ---
+### 1주차
 [1주차 IOT(사물인터넷)](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-IOT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7))<br>
-[1주차 스마트 디바이](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)<br><br>
+[1주차 스마트 디바이](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
 
+### 2주차
 [2주차 Arduino IDE 및 ESP32](https://github.com/tacoya03/Sd_Study/wiki/2%EC%A3%BC%EC%B0%A8-Arduino-IDE-%EB%B0%8F-ESP32)<br>
-[2주차 Blink 이용하여 LED 점멸시키기](https://github.com/tacoya03/Sd_Study/wiki/2%EC%A3%BC%EC%B0%A8-Blink-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-LED-%EC%A0%90%EB%A9%B8%EC%8B%9C%ED%82%A4%EA%B8%B0)<br><br>
+[2주차 Blink 이용하여 LED 점멸시키기](https://github.com/tacoya03/Sd_Study/wiki/2%EC%A3%BC%EC%B0%A8-Blink-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-LED-%EC%A0%90%EB%A9%B8%EC%8B%9C%ED%82%A4%EA%B8%B0)
 
-[3주차 GPIO PIN을 활용하여 LED제어](https://github.com/tacoya03/Sd_Study/wiki/3%EC%A3%BC%EC%B0%A8-GPIO-PIN%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-LED%EC%A0%9C%EC%96%B4)<br>
+### 3주차
+[3주차 GPIO PIN을 활용하여 LED제어](https://github.com/tacoya03/Sd_Study/wiki/3%EC%A3%BC%EC%B0%A8-GPIO-PIN%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-LED%EC%A0%9C%EC%96%B4)
 
-[4주차 아날로그 입•출력](https://github.com/tacoya03/Sd_Study/wiki/4%EC%A3%BC%EC%B0%A8-%EC%95%84%EB%82%A0%EB%A1%9C%EA%B7%B8-%EC%9E%85%E2%80%A2%EC%B6%9C%EB%A0%A5)<br>
+### 4주차
+[4주차 아날로그 입•출력](https://github.com/tacoya03/Sd_Study/wiki/4%EC%A3%BC%EC%B0%A8-%EC%95%84%EB%82%A0%EB%A1%9C%EA%B7%B8-%EC%9E%85%E2%80%A2%EC%B6%9C%EB%A0%A5)
 
+### 5주차
 [5주차 블루투스 통신](https://github.com/tacoya03/Sd_Study/wiki/5%EC%A3%BC%EC%B0%A8-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%ED%86%B5%EC%8B%A0)<br>
 
 [6주차 Web‐Server](https://github.com/tacoya03/Sd_Study/wiki/6%EC%A3%BC%EC%B0%A8-Web%E2%80%90Server)<br>
