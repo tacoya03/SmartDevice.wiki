@@ -1,5 +1,5 @@
 # 🎯 IOT 및 스마트 디바이스
-## IoT(사물인터넷)
+## 📂 IoT(사물인터넷)
 ### 🔍 IOT란?
 **사물인터넷(IoT)은 인터넷을 통해 사물들이 서로 연결되어 데이터를 수집하고 공유하며, 이를 바탕으로 자동화와 지능형 서비스를 가능하게 하는 기술입니다.**
 
@@ -42,11 +42,10 @@
 * **5G 기술:** 더 빠른 연결과 저지연 네트워크로 IoT 확장 가속화
 * **보안 강화:** 데이터 보호 및 인증 기술 필수
 
-### **🔍 IoT의 구조 (4단계 구성)**  
+### 🔍 IoT의 구조 (4단계 구성)
 IoT(Internet of Things, 사물인터넷)는 **센서를 활용하여 데이터를 수집하고, 네트워크를 통해 전송하며, 클라우드에서 분석 후, 사용자에게 실행 결과를 제공하는 시스템**입니다.  
 
-![](https://private-user-images.githubusercontent.com/29499419/413509185-3257a6ee-1e1f-4336-b7f4-d51fbac0be11.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDEzNDc5MDYsIm5iZiI6MTc0MTM0NzYwNiwicGF0aCI6Ii8yOTQ5OTQxOS80MTM1MDkxODUtMzI1N2E2ZWUtMWUxZi00MzM2LWI3ZjQtZDUxZmJhYzBiZTExLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzA3VDExNDAwNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWQ3NDg5ZjViY2ZjNjI5YTkxNDFjODc5OWM0NTk0MDlmY2JkMWE1MTYwOWM5ZGJlYTAwNzkxYjg4NzYwMmUzMDgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.p2e13PumH1eRg8fp6tjslgRUehI4Au0YdNED__rDNjM)
-
+![스크린샷 2025-06-15 221938](https://github.com/user-attachments/assets/c48a754c-3493-4e9a-bc39-75781cdb92da)
 
 ### 🔍 IoT 시스템의 4가지 주요 요소 
 
@@ -68,8 +67,7 @@ IoT(Internet of Things, 사물인터넷)는 **센서를 활용하여 데이터�
    - **예시**: 스마트폰으로 원격 조명 제어, AI 스피커로 음악 실행  
 
 ---
-
-### **✅ IoT의 동작 원리**  
+### 🔍 IoT의 동작 원리
 
 📌 IoT가 작동하는 과정은 다음과 같습니다.  
 
@@ -90,7 +88,7 @@ IoT(Internet of Things, 사물인터넷)는 **센서를 활용하여 데이터�
 **스마트 디바이스(Smart Device)란 센서, 프로세서, 네트워크 연결 기능을 갖춘 지능형 장치로, 데이터를 수집·처리하고 다른 기기와 통신하며, 사용자의 명령 없이도 자율적으로 작동할 수 있는 전자기기입니다.**<br>
 **스마트폰, 스마트워치, 스마트 냉장고 등 다양한 형태로 존재하며, 사람과 기기, 기기 간의 상호작용이 가능합니다.**
 
-### **🔍 스마트 디바이스 특징**
+### 🔍 스마트 디바이스 특징
 특징 | 설명
 -- | --
 연결성 | Wi-Fi, 블루투스, 4G/5G 등으로 네트워크에 연결 가능
@@ -156,7 +154,7 @@ IoT(Internet of Things, 사물인터넷)는 **센서를 활용하여 데이터�
 
 ---
 
-### **✅ 스마트 디바이스의 진화 방향**  
+### 🔍 스마트 디바이스의 진화 방향 
 
 **1️⃣ AI(인공지능)와의 결합 강화**  
    - 스마트 디바이스는 AI 기술과 결합하여 **자율적 판단 및 실행**이 가능해짐  
@@ -179,7 +177,6 @@ IoT(Internet of Things, 사물인터넷)는 **센서를 활용하여 데이터�
    - **예시**: 태양광 발전 최적화, 스마트 그리드 시스템  
 
 ---
-
-## **✅ 결론**  
+### ✅ 결론
 📌 **IoT는 센서 – 네트워크 – 클라우드 – 사용자 인터페이스 구조로 동작하며, 다양한 산업에서 활용**됩니다.  
 📌 **스마트 디바이스는 AI, 5G, 엣지 컴퓨팅을 기반으로 더욱 진화하고, 보안 및 친환경 기술이 중요해질 전망**입니다.  
