@@ -1,10 +1,15 @@
-# 🎯GPIO에 대하여...
-## **1. GPIO란?**
+# 🎯 GPIO
+
+## 📂 GPIO
+
+---
+### 🔍 GPIO란?
 GPIO는 General Purpose Input Output의 약자이며, "일반적인 목적의 입출력"을 의미합니다. 특정한 기능이 정해지지 않고 사용자가 원하는 대로 입력 또는 출력으로 설정하여 사용할 수 있는 핀을 뜻합니다. ESP32는 다양한 GPIO 핀을 제공하며, 이를 통해 LED, 버튼, 센서, 모터 등 여러 전자 부품과 연결할 수 있습니다.
 
 ---
-## **2. ESP32 GPIO의 특징**
-ESP32의 GPIO 핀들은 다양한 기능을 갖추고 있으며, 다음과 같은 주요 특징을 가집니다:
+### 🔍 2. ESP32 GPIO의 특징
+ESP32의 GPIO 핀들은 다양한 기능을 갖추고 있으며, 다음과 같은 주요 특징을 가집니다:<br>
+
 1. **다양한 입출력 모드 지원**  
    - **디지털 입력/출력**: 일반적인 HIGH(1) 또는 LOW(0) 신호를 처리  
    - **PWM 출력**: 모터 속도 제어나 LED 밝기 조절을 위한 PWM(Pulse Width Modulation) 신호 제공  
@@ -25,24 +30,24 @@ ESP32의 GPIO 핀들은 다양한 기능을 갖추고 있으며, 다음과 같�
    - I²C, SPI, UART 등의 통신 프로토콜을 지원하여 다양한 센서 및 디바이스와 연결 가능  
 
 ---
-## **3. GPIO의 역할**
+### 🔍 3. GPIO의 역할
 ESP32의 GPIO 핀들은 다양한 역할을 수행하며, 대표적인 용도는 다음과 같습니다.
 
-### **1) 입력 역할**
+**1) 입력 역할**
    - **버튼 입력**: GPIO를 디지털 입력 모드로 설정하여 버튼 상태(눌림/안 눌림) 감지  
    - **센서 데이터 수집**: 온도, 습도, 거리 등 다양한 센서에서 데이터를 읽어옴  
    - **외부 신호 감지**: 광센서, 적외선 센서 등을 통해 신호 감지  
 
-### **2) 출력 역할**
+**2) 출력 역할**
    - **LED 및 모터 제어**: GPIO를 디지털 출력 또는 PWM으로 설정하여 LED 밝기 및 모터 속도 조절  
    - **릴레이 컨트롤**: 전자 기기의 ON/OFF를 제어하는 릴레이 모듈과 연결하여 스마트 스위치 구현  
 
-### **3) 통신 역할**
+**3) 통신 역할**
    - **I²C, SPI, UART 통신**: GPIO 핀을 사용하여 센서 및 디바이스와 데이터 송수신  
    - **Wi-Fi 및 Bluetooth 지원**: ESP32는 기본적으로 Wi-Fi 및 Bluetooth 기능을 내장하고 있어, GPIO를 활용하여 외부 모듈과 상호작용 가능  
 
 ---
-## **4. ESP32 GPIO 사용 시 주의사항**
+### 🔍 4. ESP32 GPIO 사용 시 주의사항
 1. **GPIO 핀 맵 확인**  
    - ESP32에는 특정 용도로 예약된 핀(GPIO6~GPIO11 등)이 있으므로 사용 전 핀 맵을 확인해야 함  
    
@@ -56,21 +61,23 @@ ESP32의 GPIO 핀들은 다양한 역할을 수행하며, 대표적인 용도는
    - GPIO0, GPIO2, GPIO5, GPIO12, GPIO15 등의 핀은 부트 모드 설정에 영향을 미칠 수 있으므로 주의해야 함  
 
 ---
+---
 # 🎯GPIO를 통한 입출력 실습
-## **1. 디지털 출력을 이용하여 LED를 켜고 끄기**
-LED가 자동으로 점멸한다<br>
 
-✅**회로 연결**
+## ⭐ 디지털 출력을 이용하여 LED를 켜고 끄기
+
+---
+### ✅ 회로 연결
 - LED 모듈
    - S(신호): **D4**
    - VCC(전원): **3.3V**
    - GND(접지): **GND**<br>
 
-✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
-
 <img width="395" alt="1" src="https://github.com/user-attachments/assets/4ae032f0-0f51-4f00-8f09-aebf7c544e4d" /><br>
 
-✅**실습 코드**
+---
+### ✅ 실습 코드
+
 ```
 const int ledPin = 4; // D4 핀에 LED 연결
 
@@ -86,17 +93,17 @@ void loop() {
 }
 ```
 
-<br>
-
-✅**실습 영상**
+---
+### 🔥 실습 결과
+LED가 자동으로 점멸한다<br>
 
 https://github.com/user-attachments/assets/338700b0-46a6-4968-88bf-5a8c3d8667bb
 
 ---
-## **2. 버튼 제어를 통해 LED 끄기**
-기본적으로 LED에 불이 켜져있는 상태이며, 버튼을 누를시에 LED에 불이 꺼지는 것을 확인할 수 있다.<br>
+---
+## ⭐ 버튼 제어를 통해 LED 끄기
 
-✅**회로 연결**
+### ✅회로 연결
 - LED 모듈
    - S: **D4**
    - VCC: **3.3V**
@@ -106,11 +113,11 @@ https://github.com/user-attachments/assets/338700b0-46a6-4968-88bf-5a8c3d8667bb
    - VCC: **3.3V**
    - GND: **GND**<br>
 
-✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
-
 <img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" /><br>
 
-✅**실습 코드**
+---
+### ✅실습 코드
+
 ```
 const int ledPin = 4;
 const int buttonPin = 33;
@@ -127,18 +134,16 @@ void loop() {
 }
 ```
 
-<br>
-
-✅**실습 영상**
-
+---
+### 🔥 실습 결과
 
 https://github.com/user-attachments/assets/121058bc-7e3a-4de1-a803-7136e8e92172
 
 ---
-## **3. 버튼 제어를 통해 LED 켜기**
-기본적으로 LED에 불이 꺼져있는 상태이며, 버튼을 누를시에 LED에 불이 켜지는 것을 확인할 수 있다.<br>
+---
+## ⭐ 버튼 제어를 통해 LED 켜기
 
-✅**회로 연결**
+### ✅ 회로 연결
 - LED 모듈
    - S: **D4**
    - VCC: **3.3V**
@@ -148,11 +153,10 @@ https://github.com/user-attachments/assets/121058bc-7e3a-4de1-a803-7136e8e92172
    - VCC: **3.3V**
    - GND: **GND**<br>
 
-✅**보드와 LED 모듈을 아래 그림과 동일하게 연결한다**
-
 <img width="392" alt="2" src="https://github.com/user-attachments/assets/691be5fe-72db-4ac0-9081-fc68e7986221" /><br>
 
-✅**실습 코드**
+---
+### ✅ 실습 코드
 ```
 const int ledPin = 4;
 const int buttonPin = 33;
@@ -169,8 +173,8 @@ void loop() {
 }
 ```
 
-<br>
-
-✅**실습 영상**
+---
+### 🔥 실습 결과
+기본적으로 LED에 불이 켜져있는 상태이며, 버튼을 누를시에 LED에 불이 꺼지는 것을 확인할 수 있다.<br>
 
 https://github.com/user-attachments/assets/fe7d1ec8-02f9-4af6-a790-ba64fbf0f864
