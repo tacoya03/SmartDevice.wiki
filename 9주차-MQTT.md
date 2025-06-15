@@ -133,7 +133,7 @@ void loop() {
 ```
 
 ---
-### ✅ 실습결과
+### 🔥 실습결과
 **초음파 센서 거리에 따라 시리얼 모니터에 출력되는 값이 변하는 것을 확인할 수 있다.**
 
 <img width="663" alt="a" src="https://github.com/user-attachments/assets/54ae216c-6009-4937-a683-9e79a317a634" />
@@ -260,6 +260,7 @@ float readUltrasonicSensor() {
 }
 ```
 
+---
 ### ✅ 실습과정
 **1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.**<br>
 
@@ -414,9 +415,9 @@ void reconnect(){
 }
 ```
 
+---
 ### 🔥 실습 결과
 * **1을 입력하였을 때 삐- 소리가 출력된다.**
 * **0을 입력하였을 때 꺼지는 것을 확인할 수 있다**
 
 https://github.com/user-attachments/assets/0b6bab24-bfaa-4b52-a3f1-2f3ead42373a
-
