@@ -1,5 +1,8 @@
 # 🎯Firebase 이용한 ESP32 IOT
-## **Firebase**
+
+## 📂 Firebase
+
+---
 ### 🔍 Firebase란?
 **Firebase는 Google에서 제공하는 모바일 및 웹 애플리케이션 개발 플랫폼입니다.** <br>
 **모바일 및 웹 애플리케이션 개발에 필요한 여러 기능을 제공하여 서버 없이도 빠르고 쉽게 앱을 만들 수 있게 도와줍니다.**
@@ -74,7 +77,9 @@ Google 종속성 | Google 서비스에 강하게 의존함 → 벤더 락인(Ven
 * Firebase Emulator Suite를 사용하면 로컬에서 Authentication, Firestore, Functions 등을 테스트 가능
 
 ---
-## **NTP**
+---
+## 📂 NTP
+
 ### 🔍 NTP란?
 **NTP(Network Time Protocol)는 David L. Mills가 최초로 개발한 컴퓨터 시스템 간에 정확한 시간 동기화를 하기 위해 설계된 인터넷 표준 프로토콜입니다. 현재는 NTPv4가 일반적으로 사용됩니다. 보통 UTC(협정 세계시) 기준으로 시간 정보를 동기화합니다.**
 
@@ -135,36 +140,15 @@ IoT/임베디드 시스템 | 센서 기록, 주기적 통신, RTC 없이 시간 
 **이 4개를 바탕으로 지연 시간(latency)과 오차(offset)를 계산하여 시계를 보정합니다.**
 
 ---
+---
 # 🎯Firebase 이용한 ESP32 IOT 실습
-## **내장 LED On/Off**
-**Firebase의 LedState값에 따라 ESP32의 내장 LED가 켜고 꺼짐을 확인하는 실습**<br><br>
 
-### ✅**실습 준비**
-1. "https://firebase.google.com/?hl=ko" 사이트에서 "ESP32-LED"라는 프로젝트 생성<br>
+## ⭐ 내장 LED On/Off
+**Firebase의 LedState값에 따라 ESP32의 내장 LED가 켜고 꺼짐을 확인하는 실습**
 
-2. 데이터베이스를 생성한다<br>
+---
+### ✅ 실습 코드
 
-3. Database의 읽기, 쓰기 규칙을 아래와 같이 설정한다
-
-<img width="1280" alt="d3" src="https://github.com/user-attachments/assets/3568cd2e-df63-4fa9-93f5-df8338931a22" />
-
-<br>4. "Realtime Database" 창에서 데이터 부분 링크를 복사한다
-
-<img width="1280" alt="b6" src="https://github.com/user-attachments/assets/1f61a559-bfaa-4006-a911-651ad11c08bf" />
-
-<br>5. "로그인 방법" 창에서 익명을 사용 설정한다
-
-<img width="1280" alt="b5" src="https://github.com/user-attachments/assets/54df0dd9-1ac4-4c2c-9fec-39c927a2a038" />
-
-<br>6. "프로젝트 설정" 에서 "웹 API키" 복사한다
-
-<img width="1280" alt="b7" src="https://github.com/user-attachments/assets/a444eff6-70c5-4d46-8c89-94e40d89d797" />
-
-<br>7. "라이브 매니저" 에서 "Firebase ESP32 Client" 설치한다
-
-<img width="203" alt="b8" src="https://github.com/user-attachments/assets/65da095c-39c1-4e55-b7f3-72651479f72a" />
-
-### ✅**실습 코드**
 ```
 #include <WiFi.h>
 #include <FirebaseESP32.h>
@@ -282,23 +266,61 @@ void loop() {
 }
 ```
 
-### ✅**실습결과**
-**1 입력 시 LED가 켜지고, 0 입력 시 불이 꺼지는것을 확인할 수 있다**
+---
+### ✅실습 준비
+1. "https://firebase.google.com/?hl=ko" 사이트에서 "ESP32-LED"라는 프로젝트 생성<br>
+
+---
+2. 데이터베이스를 생성한다<br>
+
+---
+3. Database의 읽기, 쓰기 규칙을 아래와 같이 설정한다
+
+<img width="1280" alt="d3" src="https://github.com/user-attachments/assets/3568cd2e-df63-4fa9-93f5-df8338931a22" />
+
+---
+4. "Realtime Database" 창에서 데이터 부분 링크를 복사한다
+
+<img width="1280" alt="b6" src="https://github.com/user-attachments/assets/1f61a559-bfaa-4006-a911-651ad11c08bf" />
+
+---
+5. "로그인 방법" 창에서 익명을 사용 설정한다
+
+<img width="1280" alt="b5" src="https://github.com/user-attachments/assets/54df0dd9-1ac4-4c2c-9fec-39c927a2a038" />
+
+---
+6. "프로젝트 설정" 에서 "웹 API키" 복사한다
+
+<img width="1280" alt="b7" src="https://github.com/user-attachments/assets/a444eff6-70c5-4d46-8c89-94e40d89d797" />
+
+---
+7. "라이브 매니저" 에서 "Firebase ESP32 Client" 설치한다
+
+<img width="203" alt="b8" src="https://github.com/user-attachments/assets/65da095c-39c1-4e55-b7f3-72651479f72a" />
+
+---
+### 🔥 실습 결과
+**1 입력** 시 LED가 켜지고,<br>
+**0 입력** 시 불이 꺼지는것을 확인할 수 있다
 
 https://github.com/user-attachments/assets/b33102cf-a6df-487b-8f54-a2795bbdc7c2
 
 ---
-## **빛 감지 센서값 읽기**
+---
+## ⭐ 빛 감지 센서값 읽기
 **빛 감지 센서 값을 일정 시간 간격으로 읽어오는 실습**<br><br>
 
-### ✅**실습 준비물**
+### ✅ 실습 준비물
 **ESP32, ESP32 확장 실드, 빛 감지 센서**<br>
 
-### ✅**회로연결**
+---
+### ✅ 회로연결
 
 <img width="921" alt="d4" src="https://github.com/user-attachments/assets/66372a38-887a-4ceb-9f76-7713cbc49978" />
 
-### ✅**실습코드**
+---
+### ✅ 실습코드
+
 ```
 int sensorPin = 34;
 int value = 0;
@@ -316,16 +338,19 @@ void loop() {
 }
 ```
 
-### ✅**실습결과**
+---
+### 🔥 실습결과
 **시리얼 모니터를 통해 빛 감지 센서를 가렸을 때 값이 감소하고 빛을 비추어보면 값이 증가하는 것을 확인할 수 있다.**
 
 https://github.com/user-attachments/assets/4e2a6a98-d345-4642-a435-2eed28e0c453
 
 ---
-## **빛 센서값 데이터 로킹**
+---
+## ⭐ 빛 센서값 데이터 로킹
 **Esp32의 타임스탬프를 사용하여 Firebase 실시간 데이터베이스에 데이터 로깅하는 실습**<br><br>
 
-### ✅**실습코드**
+### ✅ 실습코드
+
 ```
 #include <WiFi.h>
 #include <FirebaseESP32.h>
@@ -460,19 +485,22 @@ void loop() {
 }
 ```
 
-### ✅**실습결과**
+### 🔥 실습결과
 **"room1" 폴더에서 새롭게 생성되는 노드에서 값을 확인할 수 있다.**
 
 <img width="1279" alt="b9" src="https://github.com/user-attachments/assets/4ba9fb72-fcaf-495d-882b-a0c6411d8af4" />
 
 ---
-## **Firebase의 데이터 활용**
+---
+## ⭐ Firebase의 데이터 활용
 **ESP32에 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시해주는 실습**<br><br>
 
-### ✅**실습과정**
+### ✅ 실습과정
 **"ESP32-LIGHT-SENSOR" 프로젝트를 생성한다.**
 
-### ✅**실습코드**
+---
+### ✅ 실습코드
+
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -624,46 +652,54 @@ void loop() {
 </html>
 ```
 
-### ✅**실습결과**
+---
+### 🔥 실습결과
 **인터넷 브라우저 창에서 실행되며, ESP32에서 Firebase로 보내는 데이터들이 실시간 그래프로 표현되는 것을 확인할 수 있다.**
 
 <img width="1279" alt="c9" src="https://github.com/user-attachments/assets/913edfcc-88e5-4c46-bc6a-fe2a923667f4" />
 
-
 ---
-## **Firebase 웹 앱 호스팅**
+---
+## ⭐ Firebase 웹 앱 호스팅
 **웹 앱을 통하여 조회할 수 있게 웹사이트 호스팅하는 실습**<br><br>
 
-### ✅**실습준비**
-**1. "https://firebase.google.com/docs/cli?hl=ko" 사이트에서 본인 운영체제에 맞는 CLI 바이너리를 설치한다.**
+### ✅ 실습준비
+**1. "https://firebase.google.com/docs/cli?hl=ko" 사이트에서 본인 운영체제에 맞는 CLI 바이너리를 설치한다.**<br>
 
-<br>2. 로그인 메시지 발생하고 Firebase 프롬프트를 통해 실습을 진행한다.
+---
+2. 로그인 메시지 발생하고 Firebase 프롬프트를 통해 실습을 진행한다.
 <img width="921" alt="c2" src="https://github.com/user-attachments/assets/94cde716-d7db-43f2-bb05-4ba93d24025c" />
 
-<br>3. "cd" 명령어를 사용하여 위치 이동 후, "mkdir" 명령어를 사용하여 폴더 생성, 다시 "cd" 명령어를 사용하여 생성한 프로젝트로 이동한다
+---
+3. "cd" 명령어를 사용하여 위치 이동 후, "mkdir" 명령어를 사용하여 폴더 생성, 다시 "cd" 명령어를 사용하여 생성한 프로젝트로 이동한다
 
 <img width="921" alt="c3" src="https://github.com/user-attachments/assets/066b10c2-00b5-4139-9153-3b412f480381" />
 
-<br>4. "firebase projects"list" 입력하고 리스트를 확인한다.
+---
+4. "firebase projects"list" 입력하고 리스트를 확인한다.
 
 <img width="689" alt="c4" src="https://github.com/user-attachments/assets/46f30f18-00e5-4d43-9867-cc73bd32f006" />
 
-<br>5. "firebase init" 입력하고 프로젝트 및 Hosting 설정을 진행한다.
+---
+5. "firebase init" 입력하고 프로젝트 및 Hosting 설정을 진행한다.
 
 <img width="893" alt="c5" src="https://github.com/user-attachments/assets/9f407a33-6a75-447d-a49f-d0434f4cdd5a" />
 
-<br>6. 첫번째 질문에는 "public", 두번째 질문에는 "n" 세번째 질문에는 "n"을 입력한다.
+---
+6. 첫번째 질문에는 "public", 두번째 질문에는 "n" 세번째 질문에는 "n"을 입력한다.
 
 <img width="730" alt="c6" src="https://github.com/user-attachments/assets/4cd68176-bcb0-454a-9e0b-06fd1ecd8e30" />
 
-<br>7. 전 실습에서 작성하던 "index.html" 파일을 전에 생성한 "project" 폴더 안에있는 "public" 폴더에 덮어쓰기 한다.<br>
+---
+7. 전 실습에서 작성하던 "index.html" 파일을 전에 생성한 "project" 폴더 안에있는 "public" 폴더에 덮어쓰기 한다.<br>
 
-<br>8. "firebase deploy" 입력하고 출력된 URL을 복사하여 인터넷 브라우저에 붙여넣는다.
+---
+8. "firebase deploy" 입력하고 출력된 URL을 복사하여 인터넷 브라우저에 붙여넣는다.
 
 <img width="676" alt="c7" src="https://github.com/user-attachments/assets/630533cc-e7ba-408c-afa6-272076d123db" />
 
-
-### ✅**실습결과**
+---
+### 🔥 실습 결과
 **인터넷 브라우저 창에서 실행되며, ESP32에서 Firebase로 보내는 데이터들이 실시간 그래프로 표현되는 것을 확인할 수 있다.**
 
 <img width="1280" alt="c8" src="https://github.com/user-attachments/assets/4ef62fa6-91fd-4c04-a48f-e2cfc21e187f" />
