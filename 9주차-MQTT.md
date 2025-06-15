@@ -1,10 +1,14 @@
 # 🎯MQTT
-## **MQTT (Message Queuing Telemetry Transport)란?**
-### 🔍 MTQQ의 정의
-경량 메시지 통신 프로토콜로, 발행/구독(Publish/Subscribe) 모델을 사용합니다. IBM이 1999년에 개발했으며, 저전력·저대역폭 환경에 최적화되어 있어 IoT(사물인터넷) 분야에서 널리 사용됩니다.
+
+## 📂 MQTT (Message Queuing Telemetry Transport)
 
 ---
-### 🔍 MTQQ의 특징
+### 🔍 MQTT의 정의
+경량 메시지 통신 프로토콜로, 발행/구독(Publish/Subscribe) 모델을 사용합니다.<br>
+IBM이 1999년에 개발했으며, 저전력·저대역폭 환경에 최적화되어 있어 IoT(사물인터넷) 분야에서 널리 사용됩니다.
+
+---
+### 🔍 MQTT의 특징
 * **경량성**
    * 헤더 크기가 작고 오버헤드가 적어 저사양 장치에서 사용하기 적합
 
@@ -73,18 +77,24 @@ Topic | 메시지를 구분하는 문자열 주소 체계 (예: home/temperature
    * **Java:** eclipse-paho
 
 ---
+---
 # 🎯MQTT 실습
-## **1. 초음파 센서 거리 측정**
-**ESP32에 초음파 센서를 연결하여 거리 측정해보는 실습입니다.**<br><br>
 
-### ✅**실습 준비물**
+## ⭐ 초음파 센서 거리 측정
+**ESP32에 초음파 센서를 연결하여 거리 측정해보는 실습입니다.**
+
+---
+### ✅ 실습 준비물
 **ESP32, ESP32 확장 실드, 초음파 센서**
 
-### ✅**회로연결**
+---
+### ✅ 회로연결
 
 <img width="948" alt="2" src="https://github.com/user-attachments/assets/09a02d6d-b352-4915-8116-2c4782fc7935" />
 
-### ✅**실습코드**
+---
+### ✅ 실습코드
+
 ```
 const int trigPin = 12;  // 초음파 센서의 트리거 핀
 const int echoPin = 14;  // 초음파 센서의 에코 핀
@@ -122,21 +132,25 @@ void loop() {
 }
 ```
 
-### ✅**실습결과**
+---
+### ✅ 실습결과
 **초음파 센서 거리에 따라 시리얼 모니터에 출력되는 값이 변하는 것을 확인할 수 있다.**
 
 <img width="663" alt="a" src="https://github.com/user-attachments/assets/54ae216c-6009-4937-a683-9e79a317a634" />
 
 ---
-## **2. 초음파 센서값 (Publish)**
+---
+## ⭐ 초음파 센서값 (Publish)
 **"MQTT Explorer" 프로그램을 이용하여 초음파 센서값을 출력하여 확인해보는 실습입니다.**<br><br>
 
-### ✅**실습준비**
+### ✅ 실습준비
 **아래 사진과 같이 라이브러리 매니저에서 "Pubsubclient"를 설치한다.**<br>
 
 <img width="227" alt="b" src="https://github.com/user-attachments/assets/91e7e265-e609-47b0-9230-f8df774a9fb2" />
 
-### ✅**실습코드**
+---
+### ✅ 실습코드
+
 ```
 #include <WiFi.h>          //Wi-Fi 연결 관련 라이브러리
 #include <PubSubClient.h>  //MQTT 프로토콜을 사용하기 위한 라이브러리
@@ -246,32 +260,38 @@ float readUltrasonicSensor() {
 }
 ```
 
-### ✅**실습과정**
-**1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.**<br><br>
+### ✅ 실습과정
+**1. "https://mqtt-explorer.com/" 사이트에서 자신의 운영체제에 맞는 프로그램을 설치한다.**<br>
+
+---
 **2. 아래 사진과 같이 Name을 "초음파센서" 지정.**<br>
 **2-1. MQTT Server(Host)를 "test.mosquitto.org" 지정.**<br>
 **2-2. Port는 "1883"을 입력하고 CONNECT 클릭**
 
 <img width="759" alt="d" src="https://github.com/user-attachments/assets/0eea6024-a899-4f5c-a2e2-79123f8e7d4a" />
 
-<br><br>
+---
 **3. "user1/esp32/ultra" 경로로 접속하고 초음파센서가 정상적으로 작동하는지 확인합니다.**
 
 <img width="759" alt="c1" src="https://github.com/user-attachments/assets/febe81b3-175a-49fb-ac82-d8714e1b0fbf" />
 
-### ✅**실습결과**
+---
+### 🔥 실습결과
 
 https://github.com/user-attachments/assets/ff98d5ca-a2ad-4d8e-84dc-823bbc8dbc3c
 
 ---
-## **3. 능동 부저 제어**
+---
+## ⭐ 능동 부저 제어
 **부저가 0.5초간 삐- 소리를 울리고, 1초간 꺼진 상태로 유지하는 행동을 반복하는 실습입니다.**<br><br>
 
-### ✅**회로연결**
+### ✅ 회로연결
 
 <img width="920" alt="f" src="https://github.com/user-attachments/assets/c67aed27-190c-4d2c-967a-d0251ab7df51" />
 
-### ✅**실습코드**
+---
+### ✅ 실습코드
+
 ```
 const int buzzerPin = 2; //led 핀 번호 설절
  
@@ -287,15 +307,18 @@ void loop (){
 }
 ```
 
-### ✅**실습결과**
+---
+### ✅ 실습결과
 
 https://github.com/user-attachments/assets/edaabbed-37c4-41b7-9527-1c35071628f7
 
 ---
-## **4. 능동 부저 (Subcriber)**
+---
+## ⭐ 능동 부저 (Subcriber)
 **"MQTT Explorer" 프로그램을 활용하여 부저 소리 제어하는 실습입니다.**<br><br>
 
-### ✅**실습코드**
+### ✅ 실습코드
+
 ```
 #include <WiFi.h>
 #include <PubSubClient.h>
@@ -391,7 +414,7 @@ void reconnect(){
 }
 ```
 
-### ✅**실습결과**
+### 🔥 실습 결과
 * **1을 입력하였을 때 삐- 소리가 출력된다.**
 * **0을 입력하였을 때 꺼지는 것을 확인할 수 있다**
 
