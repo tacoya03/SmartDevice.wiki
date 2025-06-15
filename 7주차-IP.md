@@ -1,5 +1,5 @@
 # 🎯IP
-## **IP(Internet Protocol)란?**
+## 📂 IP(Internet Protocol)
 ### 🔍 IP의 정의
 IP는 인터넷에 연결된 장치들이 서로 데이터를 주고받을 수 있도록 도와주는 통신 규칙(프로토콜)입니다.<br>
 데이터를 패킷 단위로 나누어 목적지까지 전달하는 역할을 합니다.
@@ -102,20 +102,24 @@ IP는 모든 장치에 고유한 주소(IP 주소)를 부여하여 서로를 식
 장치(네트워크 카드)에 부여된 고유한 하드웨어 주소입니다. IP는 논리적 주소, MAC은 물리적 주소입니다.
 
 ---
+---
 # 🎯DHT11 온/습도센서 제어
-## **1. Serial Monitor**
-온도와 습도를 시리얼 모니터를 통해 출력하는 실습입니다.<br>
 
-### ✅**회로연결**
+## ⭐ Serial Monitor
+온도와 습도를 시리얼 모니터를 통해 출력하는 실습입니다
+
+---
+### ✅회로연결
 
 <img width="965" alt="12" src="https://github.com/user-attachments/assets/221f330b-555d-4ca8-80dd-44ec330fb75e" />
 
-### ✅**실습준비**
+### ✅실습준비
 아래 사진처럼 라이브 매니저에서 "DHT sensor library"를 설치한다
 
 <img width="203" alt="6" src="https://github.com/user-attachments/assets/0e4a0097-dfd9-4957-b262-98f560fa5dfd" />
 
-### ✅**실습코드**
+### ✅실습코드
+
 ```
 #include <DHT.h>
 
@@ -145,30 +149,30 @@ void loop() {
   Serial.print(humidity);
   Serial.println(" %");
 }
-
 ```
 
-### ✅**실습결과**
+### 🔥 실습결과
 시리얼 모니터를 통해 현재 온도와 습도값이 출력되는 것을 확인할 수 있다.
 
 <img width="1280" alt="2" src="https://github.com/user-attachments/assets/2b026c97-fd30-4116-87c8-bd94ebfa18a9" />
 
 ---
-## **2. Text Mode**
+---
+## ⭐ Text Mode
 온도와 습도를 TEXT모드로 출력하는 실습입니다.<br>
-코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br>
+코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br><br>
 
-### ✅**실습준비**
+### ✅실습준비
 **1. 라이브러리 매니저에서 "Async TCP"를 설치한다.**
 
 <img width="200" alt="4" src="https://github.com/user-attachments/assets/1d4dbfc9-d57d-415e-8504-289a42d61dc6" />
 
-<br><br>
+---
 **2. 라이브러리 매니저에서 "ESPAsyncWebSrv"를 설치한다.**
 
 <img width="206" alt="3" src="https://github.com/user-attachments/assets/baea0c86-f4cc-4143-bea6-b5d8210059ba" />
 
-<br><br>
+---
 **3. 라이브러리 매니저에서 "Adafruit Unified Sensor"를 설치한다.**
 
 <img width="197" alt="5" src="https://github.com/user-attachments/assets/ab8953a6-340f-4669-a4a4-d6c8359a7fe3" />
@@ -178,7 +182,9 @@ void loop() {
 "Content-Type" 항목에서 오류가 발생할 수 있습니다.<br>
 "text/plain; charset=utf-8" 위 같이 코드를 수정하면 정상적으로 출력됩니다.<br><br>
 
-### ✅**실습코드**
+---
+### ✅실습코드
+
 ```
 #include <WiFi.h>
 #include <AsyncTCP.h>
@@ -266,18 +272,19 @@ void loop() {
 }
 ```
 
-### ✅**실습결과**
+---
+### 🔥실습결과
 TEXT 모드로 출력하였을 때 정상적으로 출력되는 것을 확인할 수 있다.
 
 <img width="640" alt="18" src="https://github.com/user-attachments/assets/dd970b95-5878-4325-b638-5a101cd6754e" />
 
-
 ---
-## **3. HTML Mode**
+---
+## ⭐ HTML Mode
 온도와 습도를 HTML모드로 출력해보는 실습입니다.<br>
-코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br>
+코드를 실행시킨 후, 시리얼 모니터에 출력된 IP주소로 접속합니다.<br><br>
 
-### ✅**실습코드**
+### ✅ 실습코드
 ```
 #include <WiFi.h>
 #include <AsyncTCP.h>
@@ -457,27 +464,30 @@ void loop(){
 
 ```
 
-### ✅**실습결과**
+### 🔥 실습결과
 HTML 모드에서 정상적으로 출력되는 것을 확인할 수 있다.
 
 <img width="1280" alt="8" src="https://github.com/user-attachments/assets/489e31b2-f6fe-43b2-aadc-8a5a5863b1dc" />
 
 
 ---
-## **4. URL 접속**
-### ✅**실습과정**
-**1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.**<br><br>
+---
+## ⭐ URL 접속<br><br>
+
+### ✅ 실습 과정
+**1. "https://ngrok.com/download" 사이트에서 프로그램 설치 후 압축을 풀어준다.**<br>
 **2. "Your Authtoken"에서 Authtoken 내역을 복사한다**
 
 <img width="998" alt="13" src="https://github.com/user-attachments/assets/32792915-1361-4bf8-aa76-1472028e5bd7" />
 
-<br><br>
+---
 **3. Ngrok 인증키값 저장하기**<br>
 "ngrok config add-authtoken 인증키값" 명령을 프롬프트 창에서 실행하여 인증키 값을 저정해둡니다.
 
 <img width="742" alt="15" src="https://github.com/user-attachments/assets/0ee146eb-66f6-49d8-a509-46b05c01d646" />
 
-### ✅**실습결과**
+---
+### 🔥 실습 결과
 URL에 정상적으로 접속되는 것을 확인할 수 있다.
 
 <img width="379" alt="16" src="https://github.com/user-attachments/assets/d350a827-685e-47a0-a12a-ae3237896a48" />
