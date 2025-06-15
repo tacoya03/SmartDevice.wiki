@@ -1,1 +1,1 @@
-Welcome to the Sd_Study wiki!
+[링크](https://github.com/tacoya03/Sd_Study/wiki/1%EC%A3%BC%EC%B0%A8-IOT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7))
