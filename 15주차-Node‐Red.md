@@ -13,12 +13,12 @@
 **Firebase의 LedState값에 따라 ESP32의 내장 LED가 켜고 꺼짐을 확인하는 실습**
 
 ### ✅ 실습 과정
-* 1. 일반에서 **"inject" 노드**를 추가
-   * 
+* 일반에서 **"inject" 노드**를 추가
+   * dd
 
 ![스크린샷 2025-06-21 225611](https://github.com/user-attachments/assets/d489252e-a712-4f82-b1d0-d612687cf9ba)
 
-* 2. 일반에서 **"debug" 노드**를 추가
+* 일반에서 **"debug" 노드**를 추가
 
 ![스크린샷 2025-06-21 225056](https://github.com/user-attachments/assets/a41fb158-2861-4ce6-84f8-ca2f6cda5dfe)
 
@@ -33,24 +33,24 @@
 ## ⭐ 날씨 Api 받아와서 출력해보기
 
 ### ✅ 실습 과정
-* 1. 일반에서 **"inject" 노드**를 추가
+* 일반에서 **"inject" 노드**를 추가
 
 ![Uploading 스크린샷 2025-06-21 224736.png…]()
 
-* 2. 네트워크에서 **"http request" 노드**를 추가
+* 네트워크에서 **"http request" 노드**를 추가
    * 메소드: **GET**
    * URL: **"Open Weather Map" API 값**을 입력
    * 페이로드: **ignore**
 
 ![스크린샷 2025-06-21 224504](https://github.com/user-attachments/assets/232b2837-6499-436b-9b58-0bb1ac170f80)
 
-* 3. parser에서 **"json" 노드**를 추가
+* parser에서 **"json" 노드**를 추가
    * 동작: **항상 JavaScript 오브젝트로 변환**
    * 프로퍼티: **msg.payload**
 
 ![스크린샷 2025-06-21 224635](https://github.com/user-attachments/assets/6f5317ac-5faf-4e50-85c9-42f4afcc734f)
 
-* 4. 일반에서 **"debug" 노드**를 추가
+* 일반에서 **"debug" 노드**를 추가
 
 ![스크린샷 2025-06-21 224702](https://github.com/user-attachments/assets/f6eb0905-15c7-4ba9-9291-6d5abd4b5269)
 
