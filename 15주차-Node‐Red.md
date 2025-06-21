@@ -79,8 +79,12 @@ Node-RED는 JavaScript 기반의 플로우(flow) 기반 프로그래밍 도구�
 ---
 # 🎯Node-Red 실습
 
-## ⭐ debug에 텍스트 출력
-**Firebase의 LedState값에 따라 ESP32의 내장 LED가 켜고 꺼짐을 확인하는 실습**
+## ⭐ debug에 텍스트 출력<br><br>
+
+---
+### ✅ 노드 연결
+
+![스크린샷 2025-06-21 225540](https://github.com/user-attachments/assets/e5f59361-fed2-4511-a500-b22f72d5ee19)
 
 ---
 ### ✅ 실습 과정
@@ -105,6 +109,12 @@ Node-RED는 JavaScript 기반의 플로우(flow) 기반 프로그래밍 도구�
 ## ⭐ 덧셈
 **"inject" 노드로 24 입력하고, "function" 노드로 +5 해보기**
 
+---
+### ✅ 노드 연결
+
+![스크린샷 2025-06-21 234005](https://github.com/user-attachments/assets/092cd537-5c9a-4b15-8f2d-b06ce064c287)
+
+---
 ### ✅ 실습 과정
 * 일반에서 **"inject" 노드**를 추가
    * msg.payload = 24
@@ -133,6 +143,12 @@ return msg;
 ---
 ## ⭐ 날씨 Api 받아와서 출력해보기<br><br>
 
+---
+### ✅ 노드 연결
+
+![스크린샷 2025-06-21 234150](https://github.com/user-attachments/assets/a62bb2c5-e29d-45cf-8749-08d27e312b93)
+
+---
 ### ✅ 실습 과정
 * 일반에서 **"inject" 노드**를 추가
 
