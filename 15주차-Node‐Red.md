@@ -32,6 +32,33 @@
 
 ---
 ---
+## ⭐ 덧셈
+"inject" 노드로 24 입력하고, "function" 노드로 +5 해보기
+
+### ✅ 실습 과정
+* 일반에서 **"inject" 노드**를 추가
+   * msg.payload = 24
+   * msg.topic = +5 실행
+
+![스크린샷 2025-06-21 231003](https://github.com/user-attachments/assets/11bdaf9e-85f8-4e97-a7be-7246433a72a6)
+
+* 기능에서 "fumction" 노드를 추가
+⚠️"Number" 붙이지 않으면 문자열로 인식하게 됩니다⚠️
+
+```
+msg.payload = Number(msg.payload)+5;
+return msg;
+```
+
+![스크린샷 2025-06-21 231939](https://github.com/user-attachments/assets/d5e3da3c-0ac9-4e09-bbbd-24b27556084d)
+
+### 🔥 실습결과
+아래와 같이 24 + 5 인 29가 출력되는 것을 확인할 수 있습니다.
+
+![스크린샷 2025-06-21 232118](https://github.com/user-attachments/assets/9f539b37-1d6b-4544-a013-02431d8cef88)
+
+---
+---
 ## ⭐ 날씨 Api 받아와서 출력해보기<br>
 
 ### ✅ 실습 과정
