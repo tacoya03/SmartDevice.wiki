@@ -55,7 +55,10 @@
 ![스크린샷 2025-06-21 224702](https://github.com/user-attachments/assets/f6eb0905-15c7-4ba9-9291-6d5abd4b5269)
 
 ### 🔥 실습결과
-결과는 아래와 같이 출력이 되고, 제가 관심있는 부분만 아래에 추가로 정리해봤습니다
+결과는 아래와 같이 출력이 되고, 출력내용 사진 아래에 추가로 정리해봤습니다
+
+![스크린샷 2025-06-21 222015](https://github.com/user-attachments/assets/f2b6e969-7ccf-4b23-be1a-ebdb9711c0fa)
+
 * weather
    * main: **Clouds** (구름)
 
@@ -71,5 +74,3 @@
 * wind
    * speed: 1.74m/s (바람속도)
    * deg: 245° (풍향)
-
-![스크린샷 2025-06-21 222015](https://github.com/user-attachments/assets/f2b6e969-7ccf-4b23-be1a-ebdb9711c0fa)
