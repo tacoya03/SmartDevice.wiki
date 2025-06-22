@@ -257,7 +257,12 @@ npm install -g --unsafe-perm node-red
 ---
 ### ✅ 실습 과정
 
-* "https://openweathermap.org/" Open Weather Map 사이트에서 Api 값을 받아온다
+* "https://openweathermap.org/" Open Weather Map 사이트에 접속한다
+
+![스크린샷 2025-06-22 212227](https://github.com/user-attachments/assets/bc93ae87-caa5-47c0-85ee-14a4c391d99e)
+
+---
+"API" 카테고리에서 Api 호출 받아오는 방법을 참고한다
 
 ![스크린샷 2025-06-22 212142](https://github.com/user-attachments/assets/ae8032c9-fdbd-45e4-af75-23fbedb438e3)
 
