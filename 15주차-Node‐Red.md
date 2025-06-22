@@ -130,6 +130,87 @@ npm install -g --unsafe-perm node-red
 
 ---
 ---
+## ⭐ 메세지 객체 속성 출력하기
+
+### ✅ 노드 연결
+
+![스크린샷 2025-06-22 205227](https://github.com/user-attachments/assets/804380db-c1e4-434e-b0e4-e5432f54b3fa)
+
+### ✅ 실습 과정
+* "inject" 노드
+
+![스크린샷 2025-06-22 205240](https://github.com/user-attachments/assets/008b6d92-e6d9-4e38-9a4e-343750c1f029)
+
+---
+* 첫번째 "debug" 노드
+
+![스크린샷 2025-06-22 205247](https://github.com/user-attachments/assets/1c5ca2d7-d0c9-4cae-8b9e-2e963fc76c27)
+
+---
+* 두번째 "debug" 노드
+
+![스크린샷 2025-06-22 205253](https://github.com/user-attachments/assets/66174bad-1271-4c43-9e4c-49b5721f50f0)
+
+---
+* 세번째 "debug" 노드
+
+![스크린샷 2025-06-22 205300](https://github.com/user-attachments/assets/280c610c-4d1a-4ac6-ad49-b622f9f825c3)
+
+---
+### 🔥 실습결과
+
+![스크린샷 2025-06-22 205233](https://github.com/user-attachments/assets/a253a1d6-aaa3-449e-a6e4-e3144fd9b13c)
+
+---
+---
+## ⭐ 디버그 모드 비활성화
+
+### ✅ 노드 연결
+
+![스크린샷 2025-06-22 205847](https://github.com/user-attachments/assets/95d54a6f-29b1-4f9c-9c9f-f5ff1f6536ec)
+
+---
+### ✅ 실습 과정
+* "topic" 문구인 "debug 4"를 제외한 나머지를 비활성화 한다.
+
+![스크린샷 2025-06-22 205847](https://github.com/user-attachments/assets/4e8b6450-d3ca-41b9-834b-cc93c52cfefb)
+
+---
+### 🔥 실습결과
+
+![스크린샷 2025-06-22 205854](https://github.com/user-attachments/assets/06b0c821-f30e-4193-8807-fcb7106488db)
+
+---
+---
+## ⭐ 문자열 변경
+
+### ✅ 노드 연결
+
+![스크린샷 2025-06-22 210445](https://github.com/user-attachments/assets/386203b1-28f2-41c8-91c9-663d6db688d8)
+
+---
+### ✅ 실습 과정
+* "inject" 노드
+
+![스크린샷 2025-06-22 210450](https://github.com/user-attachments/assets/83a0d430-2d78-4ee8-b613-119eed15666c)
+
+---
+* "function" 노드
+
+![스크린샷 2025-06-22 210457](https://github.com/user-attachments/assets/5b65a7be-aa2f-4fd8-87a4-af373913d04d)
+
+* "debug" 노드
+
+![스크린샷 2025-06-22 210504](https://github.com/user-attachments/assets/2090e8a2-7935-446d-93f9-b2e75bd22d2d)
+
+---
+### 🔥 실습결과
+"inject" 노드에 "안녕"과 "function" 노드의 "하십니까"가 합쳐져서 출력된다
+
+![스크린샷 2025-06-22 210520](https://github.com/user-attachments/assets/a7eeab95-f0a8-4050-8cdf-96a9ce0ab868)
+
+---
+---
 ## ⭐ 덧셈
 **"inject" 노드로 24 입력하고, "function" 노드로 +5 해보기**
 
