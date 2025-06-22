@@ -136,6 +136,7 @@ npm install -g --unsafe-perm node-red
 
 ![스크린샷 2025-06-22 205227](https://github.com/user-attachments/assets/804380db-c1e4-434e-b0e4-e5432f54b3fa)
 
+---
 ### ✅ 실습 과정
 * "inject" 노드
 
@@ -214,7 +215,6 @@ npm install -g --unsafe-perm node-red
 ## ⭐ 덧셈
 **"inject" 노드로 24 입력하고, "function" 노드로 +5 해보기**
 
----
 ### ✅ 노드 연결
 
 ![스크린샷 2025-06-22 211142](https://github.com/user-attachments/assets/38ddf8f8-feb1-46d2-b3ca-eeca56a5fcc2)
