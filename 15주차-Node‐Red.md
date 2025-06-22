@@ -247,6 +247,8 @@ npm install -g --unsafe-perm node-red
 ---
 ---
 ## ⭐ 날씨 Api 받아와서 출력해보기 **(추가실습)**
+** "Open Weather Map" 사이트 날씨 Api 값을 받아와서 출력해 보았습니다.
+
 
 ### ✅ 노드 연결
 
@@ -254,6 +256,12 @@ npm install -g --unsafe-perm node-red
 
 ---
 ### ✅ 실습 과정
+
+* "https://openweathermap.org/" Open Weather Map 사이트에서 Api 값을 받아온다
+
+![스크린샷 2025-06-22 212142](https://github.com/user-attachments/assets/ae8032c9-fdbd-45e4-af75-23fbedb438e3)
+
+---
 * 일반에서 **"inject" 노드**를 추가
 
 ![스크린샷 2025-06-21 224946](https://github.com/user-attachments/assets/4ac6beec-1a3f-4495-a8ba-87d9de14de6d)
