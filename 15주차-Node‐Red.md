@@ -83,17 +83,29 @@ Node-RED는 JavaScript 기반의 플로우(flow) 기반 프로그래밍 도구�
 
 ---
 ### ✅ 실습 준비
-* Node-Red를 위해 "Node.Js"를 설치합니다.
+* Node-Red를 위해 "Node.Js"를 설치합니다.<br>
 "https://nodejs.org/ko"
 
 ![스크린샷 2025-06-21 113315](https://github.com/user-attachments/assets/44586db2-2c75-447e-a31b-dedafd7fd77e)
 
 ---
+* 설치된 파일을 실행시키고, "명령 프롬포트"를 열고, 아래 코드를 입력한다
 
+```
+npm install -g --unsafe-perm node-red
+```
 
-## ⭐ debug에 텍스트 출력
+![스크린샷 2025-06-21 114527](https://github.com/user-attachments/assets/1d72258d-a92c-4095-8e8b-ef6d454ade29)
 
 ---
+* 다음으로 "node-red" 입력해서 아래 주소를 복사하고, 웹 브라우저에 붙여넣는다
+
+![스크린샷 2025-06-21 114852](https://github.com/user-attachments/assets/7356d8f7-72b2-498e-b199-9267b04d2899)
+
+---
+---
+## ⭐ debug에 텍스트 출력
+
 ### ✅ 노드 연결
 
 ![스크린샷 2025-06-21 225540](https://github.com/user-attachments/assets/e5f59361-fed2-4511-a500-b22f72d5ee19)
