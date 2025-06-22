@@ -217,7 +217,7 @@ npm install -g --unsafe-perm node-red
 ---
 ### ✅ 노드 연결
 
-![스크린샷 2025-06-21 234005](https://github.com/user-attachments/assets/092cd537-5c9a-4b15-8f2d-b06ce064c287)
+![스크린샷 2025-06-22 211142](https://github.com/user-attachments/assets/38ddf8f8-feb1-46d2-b3ca-eeca56a5fcc2)
 
 ---
 ### ✅ 실습 과정
@@ -225,28 +225,27 @@ npm install -g --unsafe-perm node-red
    * msg.payload = 24
    * msg.topic = +5 실행
 
-![스크린샷 2025-06-21 231003](https://github.com/user-attachments/assets/11bdaf9e-85f8-4e97-a7be-7246433a72a6)
+![스크린샷 2025-06-22 211153](https://github.com/user-attachments/assets/aac7ba52-a3a8-409f-b1ce-9bf2450767b0)
 
 ---
-* 기능에서 "fumction" 노드를 추가
-⚠️"Number" 붙이지 않으면 문자열로 인식하게 됩니다⚠️
+* "function" 노드
 
-```
-msg.payload = Number(msg.payload)+5;
-return msg;
-```
+![스크린샷 2025-06-22 211203](https://github.com/user-attachments/assets/115ff9a5-d80f-430f-b26d-630e832495db)
 
-![스크린샷 2025-06-21 231939](https://github.com/user-attachments/assets/d5e3da3c-0ac9-4e09-bbbd-24b27556084d)
+---
+* "debug" 노드
+
+![스크린샷 2025-06-22 211434](https://github.com/user-attachments/assets/75540ec7-6efa-409c-9763-dd2f451c446f)
 
 ---
 ### 🔥 실습결과
 아래와 같이 24 + 5 인 29가 출력되는 것을 확인할 수 있습니다.
 
-![스크린샷 2025-06-21 232118](https://github.com/user-attachments/assets/9f539b37-1d6b-4544-a013-02431d8cef88)
+![스크린샷 2025-06-22 211537](https://github.com/user-attachments/assets/6ab04fe8-1f2e-431e-950b-e8556d7239d5)
 
 ---
 ---
-## ⭐ 날씨 Api 받아와서 출력해보기
+## ⭐ 날씨 Api 받아와서 출력해보기 **(추가실습)**
 
 ### ✅ 노드 연결
 
