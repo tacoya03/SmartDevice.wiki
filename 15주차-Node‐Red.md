@@ -82,6 +82,18 @@ Node-RED는 JavaScript 기반의 플로우(flow) 기반 프로그래밍 도구�
 ## ⭐ debug에 텍스트 출력
 
 ---
+### ✅ 실습 준비
+* Node-Red를 위해 "Node.Js"를 설치합니다.
+"https://nodejs.org/ko"
+
+![스크린샷 2025-06-21 113315](https://github.com/user-attachments/assets/44586db2-2c75-447e-a31b-dedafd7fd77e)
+
+---
+
+
+## ⭐ debug에 텍스트 출력
+
+---
 ### ✅ 노드 연결
 
 ![스크린샷 2025-06-21 225540](https://github.com/user-attachments/assets/e5f59361-fed2-4511-a500-b22f72d5ee19)
