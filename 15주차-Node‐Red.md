@@ -165,9 +165,8 @@ return msg;
 
 ---
 ---
-## ⭐ 날씨 Api 받아와서 출력해보기<br><br>
+## ⭐ 날씨 Api 받아와서 출력해보기
 
----
 ### ✅ 노드 연결
 
 ![스크린샷 2025-06-21 234150](https://github.com/user-attachments/assets/a62bb2c5-e29d-45cf-8749-08d27e312b93)
