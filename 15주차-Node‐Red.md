@@ -247,7 +247,7 @@ npm install -g --unsafe-perm node-red
 ---
 ---
 ## ⭐ 날씨 Api 받아와서 출력해보기 **(추가실습)**
-** "Open Weather Map" 사이트 날씨 Api 값을 받아와서 출력해 보았습니다.
+* "Open Weather Map" 사이트 날씨 Api 값을 받아와서 출력해 보았습니다.
 
 
 ### ✅ 노드 연결
